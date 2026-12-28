@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logos"
+version = "1.0.0"
+description = "Logos ontological DSL compiler, linter, ontological verifier, and CLI"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.12"
+dependencies = [
+    "lark",
+    "networkx",
+    "pydantic",
+]
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+]
+dev = [
+    "pytest",
+    "ruff",
+    "pyright",
+]
+
+[project.scripts]
+logos = "logos.cli:main"
+logos-api = "logos.api:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

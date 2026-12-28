@@ -1,0 +1,25 @@
+soter v1
+# Level 1 — Single Production Cell (3 SVO elements)
+# 1 SVO triad (3^1 = 3 elements): atomic planning transformation.
+# Parafractal scale: 3^1 = 3 elements (1 SVO triads)
+
+element Cell1Planner
+    class: "Subject"
+    type: "Subject"
+    name: Cell1Planner
+    title: "Production Planner (Planning Cell)"
+
+element Cell1WorkOrder
+    class: "Object"
+    type: "Object"
+    name: Cell1WorkOrder
+    title: "Production Work Order (Planning Cell)"
+
+element Cell1ScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: Cell1ScheduleOrder
+    title: "Schedules production work order for execution (Planning Cell)"
+    performer: Cell1Planner
+    in: Cell1WorkOrder
+    out: Cell1WorkOrder

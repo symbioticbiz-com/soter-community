@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to `soter-community` are documented in this file.
+
+## [1.0.0] - 2026-12-28
+
+### Added
+
+* Initial public **SOTER v1.0 Community** release under the **Apache-2.0** license.
+* Bundled Logos ontological DSL compiler, strict syntax linter, `BusinessLinter`, and FastAPI WebAPI (`logos/`).
+* Bundled zero-dependency `soter-cli` thin client (`cli/`).
+* Hardened air-gapped Docker Compose stack (`docker-compose.yml`, `gateway/nginx.conf`).
+* Zero-install interactive Web Playground (`web/`) wired to `/api/logos/v1/validate`.
+* 7-level parafractal B2B Production & Logistics / ERP examples (`examples/level1_3.model` through `examples/level7_2187.model`, $3^1 = 3 \dots 3^7 = 2\,187$ SVO elements) plus `examples/flawed_demo.model` and deterministic generator `scripts/generate_parafractal_examples.py`.
+* Documentation ([docs/Quickstart.md](docs/Quickstart.md), [docs/Parafractal_Examples.md](docs/Parafractal_Examples.md)) and automated verification suite (`tests/test_community_examples.py`).

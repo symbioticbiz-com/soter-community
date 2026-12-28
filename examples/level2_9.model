@@ -1,0 +1,67 @@
+soter v1
+# Level 2 — Production Line (9 elements)
+# 3 SVO triads (3^2 = 9 elements): Planning, Assembly, and Quality cells.
+# Parafractal scale: 3^2 = 9 elements (3 SVO triads)
+
+element PlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: PlanPlanner
+    title: "Production Planner (Planning Cell)"
+
+element PlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: PlanWorkOrder
+    title: "Production Work Order (Planning Cell)"
+
+element PlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: PlanScheduleOrder
+    title: "Schedules production work order for execution (Planning Cell)"
+    performer: PlanPlanner
+    in: PlanWorkOrder
+    out: PlanWorkOrder
+
+element MakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: MakeOperator
+    title: "Line Operator (Assembly Cell)"
+
+element MakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: MakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Assembly Cell)"
+
+element MakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: MakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Assembly Cell)"
+    performer: MakeOperator
+    in: MakeAssemblyBatch
+    out: MakeAssemblyBatch
+
+element CheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: CheckInspector
+    title: "Quality Inspector (Quality Cell)"
+
+element CheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: CheckQualityCert
+    title: "Quality Inspection Certificate (Quality Cell)"
+
+element CheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: CheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Quality Cell)"
+    performer: CheckInspector
+    in: CheckQualityCert
+    out: CheckQualityCert

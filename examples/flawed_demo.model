@@ -1,0 +1,29 @@
+soter v1
+# Flawed ERP Process Demo — Deliberate Ontological Violations
+# Demonstrates SOTER Logos catching:
+#   1. Invalid performer type (Object acting as Subject)
+#   2. Circular no-op transformation (in: same / out: same)
+#   3. Orphan action with missing performer
+
+element UnverifiedInvoice
+    class: "Object"
+    type: "Object"
+    name: UnverifiedInvoice
+    title: "Supplier invoice awaiting approval"
+
+element SelfApprovingInvoice
+    class: "Action"
+    type: "Action"
+    name: SelfApprovingInvoice
+    title: "Defective step: Object performs an Action on itself"
+    performer: UnverifiedInvoice
+    in: same
+    out: same
+
+element GhostShipment
+    class: "Action"
+    type: "Action"
+    name: GhostShipment
+    title: "Defective step: Action with no accountable Subject performer"
+    in: UnverifiedInvoice
+    out: UnverifiedInvoice

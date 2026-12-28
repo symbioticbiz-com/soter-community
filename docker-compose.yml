@@ -1,0 +1,60 @@
+# SOTER Community v1.0 — Air-Gapped Self-Hosted Stack
+# Composes the Logos ontological validator + hardened Nginx gateway + Web Playground.
+#
+# Usage:
+#   docker compose up --build -d
+#   open http://127.0.0.1:8080/
+
+services:
+  logos:
+    build:
+      context: ./logos
+      dockerfile: Dockerfile
+    container_name: soter-community-logos
+    read_only: true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      LOGOS_API_HOST: "0.0.0.0"
+      LOGOS_API_PORT: "8000"
+      LOGOS_API_KEY: "${LOGOS_API_KEY:-}"
+    networks:
+      - soter-community-internal
+    restart: unless-stopped
+
+  gateway:
+    image: nginx:1.27-alpine
+    container_name: soter-community-gateway
+    user: "101:101"
+    read_only: true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=32m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./web:/usr/share/nginx/html/web:ro
+      - ./examples:/usr/share/nginx/html/examples:ro
+    ports:
+      - "127.0.0.1:${SOTER_COMMUNITY_PORT:-8080}:8080"
+    depends_on:
+      logos:
+        condition: service_healthy
+    networks:
+      - soter-community-internal
+      - soter-community-edge
+    restart: unless-stopped
+
+networks:
+  # Air-gapped internal network: logos has ZERO outbound internet access.
+  soter-community-internal:
+    driver: bridge
+    internal: true
+  soter-community-edge:
+    driver: bridge

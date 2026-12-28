@@ -1,0 +1,193 @@
+soter v1
+# Level 3 — Factory Department (27 elements)
+# 9 SVO triads (3^3 = 27 elements): 3 production lines × 3 cells.
+# Parafractal scale: 3^3 = 27 elements (9 SVO triads)
+
+element MachPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: MachPlanPlanner
+    title: "Production Planner (Machining Line / Planning Cell)"
+
+element MachPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: MachPlanWorkOrder
+    title: "Production Work Order (Machining Line / Planning Cell)"
+
+element MachPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: MachPlanScheduleOrder
+    title: "Schedules production work order for execution (Machining Line / Planning Cell)"
+    performer: MachPlanPlanner
+    in: MachPlanWorkOrder
+    out: MachPlanWorkOrder
+
+element MachMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: MachMakeOperator
+    title: "Line Operator (Machining Line / Assembly Cell)"
+
+element MachMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: MachMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Machining Line / Assembly Cell)"
+
+element MachMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: MachMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Machining Line / Assembly Cell)"
+    performer: MachMakeOperator
+    in: MachMakeAssemblyBatch
+    out: MachMakeAssemblyBatch
+
+element MachCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: MachCheckInspector
+    title: "Quality Inspector (Machining Line / Quality Cell)"
+
+element MachCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: MachCheckQualityCert
+    title: "Quality Inspection Certificate (Machining Line / Quality Cell)"
+
+element MachCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: MachCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Machining Line / Quality Cell)"
+    performer: MachCheckInspector
+    in: MachCheckQualityCert
+    out: MachCheckQualityCert
+
+element AssyPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: AssyPlanPlanner
+    title: "Production Planner (Assembly Line / Planning Cell)"
+
+element AssyPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: AssyPlanWorkOrder
+    title: "Production Work Order (Assembly Line / Planning Cell)"
+
+element AssyPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: AssyPlanScheduleOrder
+    title: "Schedules production work order for execution (Assembly Line / Planning Cell)"
+    performer: AssyPlanPlanner
+    in: AssyPlanWorkOrder
+    out: AssyPlanWorkOrder
+
+element AssyMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: AssyMakeOperator
+    title: "Line Operator (Assembly Line / Assembly Cell)"
+
+element AssyMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: AssyMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Assembly Line / Assembly Cell)"
+
+element AssyMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: AssyMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Assembly Line / Assembly Cell)"
+    performer: AssyMakeOperator
+    in: AssyMakeAssemblyBatch
+    out: AssyMakeAssemblyBatch
+
+element AssyCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: AssyCheckInspector
+    title: "Quality Inspector (Assembly Line / Quality Cell)"
+
+element AssyCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: AssyCheckQualityCert
+    title: "Quality Inspection Certificate (Assembly Line / Quality Cell)"
+
+element AssyCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: AssyCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Assembly Line / Quality Cell)"
+    performer: AssyCheckInspector
+    in: AssyCheckQualityCert
+    out: AssyCheckQualityCert
+
+element PackPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: PackPlanPlanner
+    title: "Production Planner (Packaging Line / Planning Cell)"
+
+element PackPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: PackPlanWorkOrder
+    title: "Production Work Order (Packaging Line / Planning Cell)"
+
+element PackPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: PackPlanScheduleOrder
+    title: "Schedules production work order for execution (Packaging Line / Planning Cell)"
+    performer: PackPlanPlanner
+    in: PackPlanWorkOrder
+    out: PackPlanWorkOrder
+
+element PackMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: PackMakeOperator
+    title: "Line Operator (Packaging Line / Assembly Cell)"
+
+element PackMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: PackMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Packaging Line / Assembly Cell)"
+
+element PackMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: PackMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Packaging Line / Assembly Cell)"
+    performer: PackMakeOperator
+    in: PackMakeAssemblyBatch
+    out: PackMakeAssemblyBatch
+
+element PackCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: PackCheckInspector
+    title: "Quality Inspector (Packaging Line / Quality Cell)"
+
+element PackCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: PackCheckQualityCert
+    title: "Quality Inspection Certificate (Packaging Line / Quality Cell)"
+
+element PackCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: PackCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Packaging Line / Quality Cell)"
+    performer: PackCheckInspector
+    in: PackCheckQualityCert
+    out: PackCheckQualityCert

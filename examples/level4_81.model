@@ -1,0 +1,571 @@
+soter v1
+# Level 4 — Manufacturing Plant (81 elements)
+# 27 SVO triads (3^4 = 81 elements): 3 departments × 3 lines × 3 cells.
+# Parafractal scale: 3^4 = 81 elements (27 SVO triads)
+
+element ProcMachPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: ProcMachPlanPlanner
+    title: "Production Planner (Procurement Department / Machining Line / Planning Cell)"
+
+element ProcMachPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: ProcMachPlanWorkOrder
+    title: "Production Work Order (Procurement Department / Machining Line / Planning Cell)"
+
+element ProcMachPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: ProcMachPlanScheduleOrder
+    title: "Schedules production work order for execution (Procurement Department / Machining Line / Planning Cell)"
+    performer: ProcMachPlanPlanner
+    in: ProcMachPlanWorkOrder
+    out: ProcMachPlanWorkOrder
+
+element ProcMachMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: ProcMachMakeOperator
+    title: "Line Operator (Procurement Department / Machining Line / Assembly Cell)"
+
+element ProcMachMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: ProcMachMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Procurement Department / Machining Line / Assembly Cell)"
+
+element ProcMachMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: ProcMachMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Procurement Department / Machining Line / Assembly Cell)"
+    performer: ProcMachMakeOperator
+    in: ProcMachMakeAssemblyBatch
+    out: ProcMachMakeAssemblyBatch
+
+element ProcMachCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: ProcMachCheckInspector
+    title: "Quality Inspector (Procurement Department / Machining Line / Quality Cell)"
+
+element ProcMachCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: ProcMachCheckQualityCert
+    title: "Quality Inspection Certificate (Procurement Department / Machining Line / Quality Cell)"
+
+element ProcMachCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: ProcMachCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Procurement Department / Machining Line / Quality Cell)"
+    performer: ProcMachCheckInspector
+    in: ProcMachCheckQualityCert
+    out: ProcMachCheckQualityCert
+
+element ProcAssyPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: ProcAssyPlanPlanner
+    title: "Production Planner (Procurement Department / Assembly Line / Planning Cell)"
+
+element ProcAssyPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: ProcAssyPlanWorkOrder
+    title: "Production Work Order (Procurement Department / Assembly Line / Planning Cell)"
+
+element ProcAssyPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: ProcAssyPlanScheduleOrder
+    title: "Schedules production work order for execution (Procurement Department / Assembly Line / Planning Cell)"
+    performer: ProcAssyPlanPlanner
+    in: ProcAssyPlanWorkOrder
+    out: ProcAssyPlanWorkOrder
+
+element ProcAssyMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: ProcAssyMakeOperator
+    title: "Line Operator (Procurement Department / Assembly Line / Assembly Cell)"
+
+element ProcAssyMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: ProcAssyMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Procurement Department / Assembly Line / Assembly Cell)"
+
+element ProcAssyMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: ProcAssyMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Procurement Department / Assembly Line / Assembly Cell)"
+    performer: ProcAssyMakeOperator
+    in: ProcAssyMakeAssemblyBatch
+    out: ProcAssyMakeAssemblyBatch
+
+element ProcAssyCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: ProcAssyCheckInspector
+    title: "Quality Inspector (Procurement Department / Assembly Line / Quality Cell)"
+
+element ProcAssyCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: ProcAssyCheckQualityCert
+    title: "Quality Inspection Certificate (Procurement Department / Assembly Line / Quality Cell)"
+
+element ProcAssyCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: ProcAssyCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Procurement Department / Assembly Line / Quality Cell)"
+    performer: ProcAssyCheckInspector
+    in: ProcAssyCheckQualityCert
+    out: ProcAssyCheckQualityCert
+
+element ProcPackPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: ProcPackPlanPlanner
+    title: "Production Planner (Procurement Department / Packaging Line / Planning Cell)"
+
+element ProcPackPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: ProcPackPlanWorkOrder
+    title: "Production Work Order (Procurement Department / Packaging Line / Planning Cell)"
+
+element ProcPackPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: ProcPackPlanScheduleOrder
+    title: "Schedules production work order for execution (Procurement Department / Packaging Line / Planning Cell)"
+    performer: ProcPackPlanPlanner
+    in: ProcPackPlanWorkOrder
+    out: ProcPackPlanWorkOrder
+
+element ProcPackMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: ProcPackMakeOperator
+    title: "Line Operator (Procurement Department / Packaging Line / Assembly Cell)"
+
+element ProcPackMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: ProcPackMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Procurement Department / Packaging Line / Assembly Cell)"
+
+element ProcPackMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: ProcPackMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Procurement Department / Packaging Line / Assembly Cell)"
+    performer: ProcPackMakeOperator
+    in: ProcPackMakeAssemblyBatch
+    out: ProcPackMakeAssemblyBatch
+
+element ProcPackCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: ProcPackCheckInspector
+    title: "Quality Inspector (Procurement Department / Packaging Line / Quality Cell)"
+
+element ProcPackCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: ProcPackCheckQualityCert
+    title: "Quality Inspection Certificate (Procurement Department / Packaging Line / Quality Cell)"
+
+element ProcPackCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: ProcPackCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Procurement Department / Packaging Line / Quality Cell)"
+    performer: ProcPackCheckInspector
+    in: ProcPackCheckQualityCert
+    out: ProcPackCheckQualityCert
+
+element ProdMachPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: ProdMachPlanPlanner
+    title: "Production Planner (Production Department / Machining Line / Planning Cell)"
+
+element ProdMachPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: ProdMachPlanWorkOrder
+    title: "Production Work Order (Production Department / Machining Line / Planning Cell)"
+
+element ProdMachPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: ProdMachPlanScheduleOrder
+    title: "Schedules production work order for execution (Production Department / Machining Line / Planning Cell)"
+    performer: ProdMachPlanPlanner
+    in: ProdMachPlanWorkOrder
+    out: ProdMachPlanWorkOrder
+
+element ProdMachMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: ProdMachMakeOperator
+    title: "Line Operator (Production Department / Machining Line / Assembly Cell)"
+
+element ProdMachMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: ProdMachMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Production Department / Machining Line / Assembly Cell)"
+
+element ProdMachMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: ProdMachMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Production Department / Machining Line / Assembly Cell)"
+    performer: ProdMachMakeOperator
+    in: ProdMachMakeAssemblyBatch
+    out: ProdMachMakeAssemblyBatch
+
+element ProdMachCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: ProdMachCheckInspector
+    title: "Quality Inspector (Production Department / Machining Line / Quality Cell)"
+
+element ProdMachCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: ProdMachCheckQualityCert
+    title: "Quality Inspection Certificate (Production Department / Machining Line / Quality Cell)"
+
+element ProdMachCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: ProdMachCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Production Department / Machining Line / Quality Cell)"
+    performer: ProdMachCheckInspector
+    in: ProdMachCheckQualityCert
+    out: ProdMachCheckQualityCert
+
+element ProdAssyPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: ProdAssyPlanPlanner
+    title: "Production Planner (Production Department / Assembly Line / Planning Cell)"
+
+element ProdAssyPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: ProdAssyPlanWorkOrder
+    title: "Production Work Order (Production Department / Assembly Line / Planning Cell)"
+
+element ProdAssyPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: ProdAssyPlanScheduleOrder
+    title: "Schedules production work order for execution (Production Department / Assembly Line / Planning Cell)"
+    performer: ProdAssyPlanPlanner
+    in: ProdAssyPlanWorkOrder
+    out: ProdAssyPlanWorkOrder
+
+element ProdAssyMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: ProdAssyMakeOperator
+    title: "Line Operator (Production Department / Assembly Line / Assembly Cell)"
+
+element ProdAssyMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: ProdAssyMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Production Department / Assembly Line / Assembly Cell)"
+
+element ProdAssyMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: ProdAssyMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Production Department / Assembly Line / Assembly Cell)"
+    performer: ProdAssyMakeOperator
+    in: ProdAssyMakeAssemblyBatch
+    out: ProdAssyMakeAssemblyBatch
+
+element ProdAssyCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: ProdAssyCheckInspector
+    title: "Quality Inspector (Production Department / Assembly Line / Quality Cell)"
+
+element ProdAssyCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: ProdAssyCheckQualityCert
+    title: "Quality Inspection Certificate (Production Department / Assembly Line / Quality Cell)"
+
+element ProdAssyCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: ProdAssyCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Production Department / Assembly Line / Quality Cell)"
+    performer: ProdAssyCheckInspector
+    in: ProdAssyCheckQualityCert
+    out: ProdAssyCheckQualityCert
+
+element ProdPackPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: ProdPackPlanPlanner
+    title: "Production Planner (Production Department / Packaging Line / Planning Cell)"
+
+element ProdPackPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: ProdPackPlanWorkOrder
+    title: "Production Work Order (Production Department / Packaging Line / Planning Cell)"
+
+element ProdPackPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: ProdPackPlanScheduleOrder
+    title: "Schedules production work order for execution (Production Department / Packaging Line / Planning Cell)"
+    performer: ProdPackPlanPlanner
+    in: ProdPackPlanWorkOrder
+    out: ProdPackPlanWorkOrder
+
+element ProdPackMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: ProdPackMakeOperator
+    title: "Line Operator (Production Department / Packaging Line / Assembly Cell)"
+
+element ProdPackMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: ProdPackMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Production Department / Packaging Line / Assembly Cell)"
+
+element ProdPackMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: ProdPackMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Production Department / Packaging Line / Assembly Cell)"
+    performer: ProdPackMakeOperator
+    in: ProdPackMakeAssemblyBatch
+    out: ProdPackMakeAssemblyBatch
+
+element ProdPackCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: ProdPackCheckInspector
+    title: "Quality Inspector (Production Department / Packaging Line / Quality Cell)"
+
+element ProdPackCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: ProdPackCheckQualityCert
+    title: "Quality Inspection Certificate (Production Department / Packaging Line / Quality Cell)"
+
+element ProdPackCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: ProdPackCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Production Department / Packaging Line / Quality Cell)"
+    performer: ProdPackCheckInspector
+    in: ProdPackCheckQualityCert
+    out: ProdPackCheckQualityCert
+
+element DistMachPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: DistMachPlanPlanner
+    title: "Production Planner (Distribution Department / Machining Line / Planning Cell)"
+
+element DistMachPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: DistMachPlanWorkOrder
+    title: "Production Work Order (Distribution Department / Machining Line / Planning Cell)"
+
+element DistMachPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: DistMachPlanScheduleOrder
+    title: "Schedules production work order for execution (Distribution Department / Machining Line / Planning Cell)"
+    performer: DistMachPlanPlanner
+    in: DistMachPlanWorkOrder
+    out: DistMachPlanWorkOrder
+
+element DistMachMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: DistMachMakeOperator
+    title: "Line Operator (Distribution Department / Machining Line / Assembly Cell)"
+
+element DistMachMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: DistMachMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Distribution Department / Machining Line / Assembly Cell)"
+
+element DistMachMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: DistMachMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Distribution Department / Machining Line / Assembly Cell)"
+    performer: DistMachMakeOperator
+    in: DistMachMakeAssemblyBatch
+    out: DistMachMakeAssemblyBatch
+
+element DistMachCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: DistMachCheckInspector
+    title: "Quality Inspector (Distribution Department / Machining Line / Quality Cell)"
+
+element DistMachCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: DistMachCheckQualityCert
+    title: "Quality Inspection Certificate (Distribution Department / Machining Line / Quality Cell)"
+
+element DistMachCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: DistMachCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Distribution Department / Machining Line / Quality Cell)"
+    performer: DistMachCheckInspector
+    in: DistMachCheckQualityCert
+    out: DistMachCheckQualityCert
+
+element DistAssyPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: DistAssyPlanPlanner
+    title: "Production Planner (Distribution Department / Assembly Line / Planning Cell)"
+
+element DistAssyPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: DistAssyPlanWorkOrder
+    title: "Production Work Order (Distribution Department / Assembly Line / Planning Cell)"
+
+element DistAssyPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: DistAssyPlanScheduleOrder
+    title: "Schedules production work order for execution (Distribution Department / Assembly Line / Planning Cell)"
+    performer: DistAssyPlanPlanner
+    in: DistAssyPlanWorkOrder
+    out: DistAssyPlanWorkOrder
+
+element DistAssyMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: DistAssyMakeOperator
+    title: "Line Operator (Distribution Department / Assembly Line / Assembly Cell)"
+
+element DistAssyMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: DistAssyMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Distribution Department / Assembly Line / Assembly Cell)"
+
+element DistAssyMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: DistAssyMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Distribution Department / Assembly Line / Assembly Cell)"
+    performer: DistAssyMakeOperator
+    in: DistAssyMakeAssemblyBatch
+    out: DistAssyMakeAssemblyBatch
+
+element DistAssyCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: DistAssyCheckInspector
+    title: "Quality Inspector (Distribution Department / Assembly Line / Quality Cell)"
+
+element DistAssyCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: DistAssyCheckQualityCert
+    title: "Quality Inspection Certificate (Distribution Department / Assembly Line / Quality Cell)"
+
+element DistAssyCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: DistAssyCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Distribution Department / Assembly Line / Quality Cell)"
+    performer: DistAssyCheckInspector
+    in: DistAssyCheckQualityCert
+    out: DistAssyCheckQualityCert
+
+element DistPackPlanPlanner
+    class: "Subject"
+    type: "Subject"
+    name: DistPackPlanPlanner
+    title: "Production Planner (Distribution Department / Packaging Line / Planning Cell)"
+
+element DistPackPlanWorkOrder
+    class: "Object"
+    type: "Object"
+    name: DistPackPlanWorkOrder
+    title: "Production Work Order (Distribution Department / Packaging Line / Planning Cell)"
+
+element DistPackPlanScheduleOrder
+    class: "Action"
+    type: "Action"
+    name: DistPackPlanScheduleOrder
+    title: "Schedules production work order for execution (Distribution Department / Packaging Line / Planning Cell)"
+    performer: DistPackPlanPlanner
+    in: DistPackPlanWorkOrder
+    out: DistPackPlanWorkOrder
+
+element DistPackMakeOperator
+    class: "Subject"
+    type: "Subject"
+    name: DistPackMakeOperator
+    title: "Line Operator (Distribution Department / Packaging Line / Assembly Cell)"
+
+element DistPackMakeAssemblyBatch
+    class: "Object"
+    type: "Object"
+    name: DistPackMakeAssemblyBatch
+    title: "Manufactured Assembly Batch (Distribution Department / Packaging Line / Assembly Cell)"
+
+element DistPackMakeAssembleBatch
+    class: "Action"
+    type: "Action"
+    name: DistPackMakeAssembleBatch
+    title: "Executes assembly transformation on production batch (Distribution Department / Packaging Line / Assembly Cell)"
+    performer: DistPackMakeOperator
+    in: DistPackMakeAssemblyBatch
+    out: DistPackMakeAssemblyBatch
+
+element DistPackCheckInspector
+    class: "Subject"
+    type: "Subject"
+    name: DistPackCheckInspector
+    title: "Quality Inspector (Distribution Department / Packaging Line / Quality Cell)"
+
+element DistPackCheckQualityCert
+    class: "Object"
+    type: "Object"
+    name: DistPackCheckQualityCert
+    title: "Quality Inspection Certificate (Distribution Department / Packaging Line / Quality Cell)"
+
+element DistPackCheckVerifyBatch
+    class: "Action"
+    type: "Action"
+    name: DistPackCheckVerifyBatch
+    title: "Verifies batch compliance and issues quality certificate (Distribution Department / Packaging Line / Quality Cell)"
+    performer: DistPackCheckInspector
+    in: DistPackCheckQualityCert
+    out: DistPackCheckQualityCert

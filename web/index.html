@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOTER v1.0 Community — Live Ontological Modeling Playground</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">SOTER</span>
+        <div>
+          <h1>SOTER v1.0 Community</h1>
+          <p class="subtitle">Deterministic Logos Ontological Validator &middot; Zero-Install Web Playground</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="api-status" class="pill pill-muted">API: checking...</span>
+        <a class="btn btn-ghost" href="https://github.com/piotrmoskal/soter-community" target="_blank" rel="noopener noreferrer">GitHub (Apache-2.0)</a>
+        <a class="btn btn-ghost" href="https://symbioticbiz.com" target="_blank" rel="noopener noreferrer">Symbiotic BS</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card selector-card">
+      <div class="section-head">
+        <div>
+          <h2>7-Level Parafractal Examples (3<sup>1</sup> &hellip; 3<sup>7</sup> SVO Elements)</h2>
+          <p class="muted">Select a scale from a single production cell (3 elements) up to a global holding (2,187 elements), or test ontological defect detection.</p>
+        </div>
+      </div>
+      <div id="example-buttons" class="example-bar" role="group" aria-label="Parafractal example selector"></div>
+      <p id="example-description" class="example-desc muted"></p>
+    </section>
+
+    <section class="workspace-grid">
+      <div class="card editor-card">
+        <div class="pane-head">
+          <div>
+            <h3 id="editor-filename">level1_3.model</h3>
+            <span id="editor-stats" class="muted small">0 lines &middot; 0 bytes</span>
+          </div>
+          <div class="pane-controls">
+            <label class="checkbox-label">
+              <input type="checkbox" id="strict-toggle">
+              <span>Strict lint</span>
+            </label>
+            <button id="download-btn" type="button" class="btn btn-ghost">Download .model</button>
+            <button id="validate-btn" type="button" class="btn btn-primary">Validate Model</button>
+          </div>
+        </div>
+        <textarea id="model-editor" class="code-editor" spellcheck="false" aria-label="Logos .model source editor"></textarea>
+      </div>
+
+      <div class="card report-card">
+        <div class="pane-head">
+          <h3>Deterministic Audit Report</h3>
+          <span id="latency-badge" class="pill pill-muted">&mdash;</span>
+        </div>
+
+        <div id="result-banner" class="banner banner-neutral">
+          Click <strong>Validate Model</strong> to run deterministic ontological verification via <code>/api/logos/v1/validate</code>.
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric">
+            <span class="metric-label">Elements</span>
+            <strong id="m-elements">0</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Subjects</span>
+            <strong id="m-subjects">0</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Actions</span>
+            <strong id="m-actions">0</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Objects</span>
+            <strong id="m-objects">0</strong>
+          </div>
+        </div>
+
+        <div id="violations-section" class="report-section hidden">
+          <h4>Ontological / Business Violations</h4>
+          <ul id="violations-list" class="issue-list issue-error"></ul>
+        </div>
+
+        <div id="errors-section" class="report-section hidden">
+          <h4>Syntax / Compiler Errors</h4>
+          <ul id="errors-list" class="issue-list issue-error"></ul>
+        </div>
+
+        <div id="warnings-section" class="report-section hidden">
+          <h4>Lint Warnings</h4>
+          <ul id="warnings-list" class="issue-list issue-warn"></ul>
+        </div>
+
+        <div class="report-section">
+          <div class="subhead-row">
+            <h4>Validated Elements</h4>
+            <span id="elements-note" class="muted small"></span>
+          </div>
+          <div class="table-wrap">
+            <table class="elements-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>ID</th>
+                  <th>Type</th>
+                  <th>Name</th>
+                </tr>
+              </thead>
+              <tbody id="elements-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card docs-card">
+      <h2>Quick Documentation &amp; Open Core Roadmap</h2>
+      <div class="docs-grid">
+        <div>
+          <h3>1. SVO Ontological Triad</h3>
+          <p class="muted">Every valid business transformation in Logos binds an accountable <strong>Subject</strong> (<code>performer</code>), an <strong>Action</strong>, and an <strong>Object</strong> (<code>in</code> / <code>out</code>). SOTER deterministically rejects missing performers, Objects acting as Subjects, and circular no-op loops.</p>
+        </div>
+        <div>
+          <h3>2. Self-Hosted Air-Gapped Stack</h3>
+          <pre class="code-block">git clone https://github.com/piotrmoskal/soter-community.git
+cd soter-community
+docker compose up --build -d</pre>
+        </div>
+        <div>
+          <h3>3. Release Roadmap (Open Core)</h3>
+          <ul class="roadmap-list">
+            <li><strong>SOTER v1.0 (Apache-2.0):</strong> <code>.model</code> (Logos + CLI + Web Playground + 3<sup>1</sup>&hellip;3<sup>7</sup> examples).</li>
+            <li><strong>SOTER v1.5 (Apache-2.0):</strong> <code>.fact</code> event confrontation against <code>.model</code>.</li>
+            <li><strong>SOTER v2.0:</strong> <code>Mnesis</code> persistent cryptographic fact memory (AOHCL).</li>
+            <li><strong>Commercial Converters:</strong> <code>.bpmn</code>, <code>.puml</code>, <code>.xmi</code> &rarr; <code>.model</code> &amp; <code>SQL</code> &rarr; <code>.fact</code> (SaaS + On-Premise).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Symbiotic Business Solutions Piotr Moskal &middot; SOTER Community Edition (Apache-2.0)</p>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
