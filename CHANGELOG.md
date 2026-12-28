@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.3] - 2026-12-28
+
+### Changed
+
+* Switched `web/index.html` asset references to relative paths (`./style.css`, `./app.js`) so the Web Playground works identically both at `/` and mounted under `/playground/`.
+
 ## [1.0.2] - 2026-12-28
 
 ### Changed
