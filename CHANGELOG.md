@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.2] - 2026-12-28
+
+### Changed
+
+* Updated canonical repository links in `README.md` and `web/index.html` to `https://github.com/symbioticbiz-com/soter-community`.
+
 ## [1.0.1] - 2026-12-28
 
 ### Fixed

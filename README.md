@@ -11,7 +11,7 @@ SOTER is a text-first, deterministic ontological modeling platform for enterpris
 ## 1. Project Classification
 
 * **Group:** `community`
-* **Repository:** `piotrmoskal/soter-community`
+* **Repository:** `symbioticbiz-com/soter-community`
 * **Maturity class:** Open-source Community Edition (`Apache-2.0`)
 * **Release channel:** single production SemVer tag (`vX.Y.Z`)
 
@@ -32,7 +32,7 @@ Open <https://soter.symbioticbiz.com> in your browser, pick any of the 7 parafra
 ### 3.2. Option B — Self-Hosted Air-Gapped Docker Stack
 
 ```bash
-git clone https://github.com/piotrmoskal/soter-community.git
+git clone https://github.com/symbioticbiz-com/soter-community.git
 cd soter-community
 docker compose up --build -d
 ```
