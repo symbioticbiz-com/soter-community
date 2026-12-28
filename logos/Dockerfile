@@ -10,7 +10,7 @@ WORKDIR /app
 
 RUN addgroup --system logos && adduser --system --ingroup logos logos
 
-COPY pyproject.toml README.md LICENSE ./
+COPY pyproject.toml ./
 COPY src ./src
 
 RUN pip install --no-cache-dir ".[api]"

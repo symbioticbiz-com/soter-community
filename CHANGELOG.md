@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.1] - 2026-12-28
+
+### Fixed
+
+* Removed missing `README.md` and `LICENSE` from `logos/Dockerfile` `COPY` instruction so `docker compose up --build` succeeds cleanly out of the box.
+
 ## [1.0.0] - 2026-12-28
 
 ### Added
