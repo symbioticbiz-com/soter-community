@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.5] - 2026-12-29
+
+### Changed
+
+* Replaced `"Symbiotic BS"` with `"SymbioticBiz.com"`, added dynamic copyright year, renamed navbar link to `Community` and footer link to `GitHub`, and added SBS color logo in navbar (`sbs-logo-blue.png`) and mono logo in footer (`sbs-logo-bw.png`).
+
 ## [1.0.4] - 2026-12-29
 
 ### Changed

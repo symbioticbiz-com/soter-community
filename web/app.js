@@ -217,6 +217,11 @@
   editorEl.addEventListener("input", updateEditorStats);
   validateBtn.addEventListener("click", runValidation);
 
+  const yearEl = document.getElementById("copyright-year");
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
+
   checkApiHealth();
   loadManifest();
 })();
