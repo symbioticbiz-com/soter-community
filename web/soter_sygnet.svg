@@ -1,0 +1,46 @@
+<svg
+   width="36.565418"
+   height="36.565414"
+   viewBox="0 0 36.565418 36.565414"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg">
+  <style>
+    /* Default / Light Mode: White background, Navy icon */
+    .bg-rect {
+      fill: #ffffff;
+      fill-opacity: 1;
+      stroke: none;
+    }
+    .icon-path {
+      fill: #0b1f3b;
+      fill-opacity: 1;
+    }
+
+    /* Dark Mode: Navy background, White icon */
+    @media (prefers-color-scheme: dark) {
+      .bg-rect {
+        fill: #0b1f3b;
+      }
+      .icon-path {
+        fill: #ffffff;
+      }
+    }
+  </style>
+  <g id="layer1" transform="translate(192.37488,-158.60201)">
+    <g id="g56">
+      <rect
+         class="bg-rect"
+         width="36.565418"
+         height="36.565418"
+         x="-192.37486"
+         y="158.60201"
+         style="paint-order:fill markers stroke;stroke-width:2.78477" />
+      <path
+         class="icon-path"
+         d="m -174.09272,163.65566 -0.0296,0.002 10.41073,18.03393 c 1.0662,-1.82569 1.63204,-3.90028 1.64046,-6.01448 7e-5,-6.63935 -5.38221,-12.02163 -12.02157,-12.02156 z m -0.0317,0.002 c -6.62593,0.0177 -11.98824,5.39349 -11.9893,12.01945 0.009,2.09119 0.56474,4.14367 1.61031,5.95473 z m 5.3e-4,9.09391 -5.17786,8.96753 h -5.15724 c 0.81701,1.39501 1.90699,2.61091 3.20476,3.57495 h -4.85949 v 4.81983 h 9.57939 v -8.22661 h 4.81985 v 8.22661 h 9.6439 v -4.81983 h -4.86003 c 1.29747,-0.96379 2.38727,-2.17931 3.20423,-3.57389 l -5.2207,-5.4e-4 c -1.72518,-2.98959 -3.45101,-5.97881 -5.17681,-8.96805 z"
+         style="stroke-width:1.4656;paint-order:fill markers stroke" />
+    </g>
+  </g>
+</svg>

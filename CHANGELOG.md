@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.4] - 2026-12-29
+
+### Changed
+
+* Aligned Web Playground (`web/index.html`, `web/style.css`) with the canonical SOTER Navy (`#0b1f3b`, Carbon g100) visual identity and official `soter_sygnet_dark.svg` logo.
+
 ## [1.0.3] - 2026-12-28
 
 ### Changed
