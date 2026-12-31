@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.6] - 2026-12-31
+
+### Changed
+
+* Replaced gradient PNG SBS logos in `web/` with exact vector flat-Navy (`#003153`) and white mono SVGs (`sbs-logo-navy.svg`, `sbs-logo-white.svg`).
+
 ## [1.0.5] - 2026-12-29
 
 ### Changed
