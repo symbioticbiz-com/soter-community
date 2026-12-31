@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.7] - 2026-12-31
+
+### Added
+
+* Added `Docs` link (`/docs/public/SpecPublicIndex.md`) to the Web Playground topbar and footer.
+
 ## [1.0.6] - 2026-12-31
 
 ### Changed
