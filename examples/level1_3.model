@@ -3,19 +3,20 @@ soter v1
 # 1 SVO triad (3^1 = 3 elements): atomic planning transformation.
 # Parafractal scale: 3^1 = 3 elements (1 SVO triads)
 
-element Cell1Planner
+element
     class: "Subject"
     type: "Subject"
     name: Cell1Planner
     title: "Production Planner (Planning Cell)"
 
-element Cell1WorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: Cell1WorkOrder
     title: "Production Work Order (Planning Cell)"
 
-element Cell1ScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: Cell1ScheduleOrder

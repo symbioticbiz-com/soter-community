@@ -59,17 +59,23 @@ class SoterCommunityTests(unittest.TestCase):
 
         for item in manifest:
             source = (ex_dir / item["filename"]).read_text(encoding="utf-8")
-            status, data = asyncio.run(
-                _asgi_post(app, "/v1/validate", {"source": source, "filename": item["filename"]})
-            )
-            self.assertEqual(status, 200)
-            self.assertEqual(data["valid"], item["expected_valid"], f"Mismatch on {item['filename']}")
-            self.assertEqual(data["element_count"], item["expected_elements"], f"Count mismatch on {item['filename']}")
-            if item["expected_valid"]:
-                self.assertEqual(data["business_violations"], [])
-                self.assertEqual(data["errors"], [])
-            else:
-                self.assertGreaterEqual(len(data["business_violations"]), 3)
+            for strict in (False, True):
+                status, data = asyncio.run(
+                    _asgi_post(app, "/v1/validate", {"source": source, "filename": item["filename"], "strict": strict})
+                )
+                self.assertEqual(status, 200)
+                self.assertEqual(data["valid"], item["expected_valid"], f"Mismatch on {item['filename']} (strict={strict})")
+                self.assertEqual(data["element_count"], item["expected_elements"], f"Count mismatch on {item['filename']}")
+                if item["expected_valid"]:
+                    self.assertEqual(data["business_violations"], [], f"Violations on {item['filename']} (strict={strict})")
+                    self.assertEqual(data["errors"], [])
+                    self.assertEqual(data["lint_warnings"], [], f"Warnings on {item['filename']} (strict={strict})")
+                else:
+                    self.assertGreaterEqual(len(data["business_violations"]), 3)
+                    for msg in data["business_violations"]:
+                        self.assertFalse(msg.startswith("lint_"), f"Raw i18n key returned: {msg}")
+                    for warn in data["lint_warnings"]:
+                        self.assertFalse(str(warn.get("message", "")).startswith("lint_"), f"Raw i18n key in warning: {warn}")
 
     def test_web_playground_assets_exist_and_avoid_unsafe_innerhtml(self) -> None:
         for rel in ("web/index.html", "web/style.css", "web/app.js", "LICENSE", "docker-compose.yml", "gateway/nginx.conf"):

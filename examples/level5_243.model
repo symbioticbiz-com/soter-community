@@ -3,19 +3,20 @@ soter v1
 # 81 SVO triads (3^5 = 243 elements): 3 plants across regional operations.
 # Parafractal scale: 3^5 = 243 elements (81 SVO triads)
 
-element NorthProcMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcMachPlanPlanner
     title: "Production Planner (North Plant / Procurement Department / Machining Line / Planning Cell)"
 
-element NorthProcMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProcMachPlanWorkOrder
     title: "Production Work Order (North Plant / Procurement Department / Machining Line / Planning Cell)"
 
-element NorthProcMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthProcMachPlanScheduleOrder
@@ -24,19 +25,20 @@ element NorthProcMachPlanScheduleOrder
     in: NorthProcMachPlanWorkOrder
     out: NorthProcMachPlanWorkOrder
 
-element NorthProcMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcMachMakeOperator
     title: "Line Operator (North Plant / Procurement Department / Machining Line / Assembly Cell)"
 
-element NorthProcMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthProcMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Procurement Department / Machining Line / Assembly Cell)"
 
-element NorthProcMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProcMachMakeAssembleBatch
@@ -45,19 +47,20 @@ element NorthProcMachMakeAssembleBatch
     in: NorthProcMachMakeAssemblyBatch
     out: NorthProcMachMakeAssemblyBatch
 
-element NorthProcMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcMachCheckInspector
     title: "Quality Inspector (North Plant / Procurement Department / Machining Line / Quality Cell)"
 
-element NorthProcMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProcMachCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Procurement Department / Machining Line / Quality Cell)"
 
-element NorthProcMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProcMachCheckVerifyBatch
@@ -66,19 +69,20 @@ element NorthProcMachCheckVerifyBatch
     in: NorthProcMachCheckQualityCert
     out: NorthProcMachCheckQualityCert
 
-element NorthProcAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcAssyPlanPlanner
     title: "Production Planner (North Plant / Procurement Department / Assembly Line / Planning Cell)"
 
-element NorthProcAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProcAssyPlanWorkOrder
     title: "Production Work Order (North Plant / Procurement Department / Assembly Line / Planning Cell)"
 
-element NorthProcAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthProcAssyPlanScheduleOrder
@@ -87,19 +91,20 @@ element NorthProcAssyPlanScheduleOrder
     in: NorthProcAssyPlanWorkOrder
     out: NorthProcAssyPlanWorkOrder
 
-element NorthProcAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcAssyMakeOperator
     title: "Line Operator (North Plant / Procurement Department / Assembly Line / Assembly Cell)"
 
-element NorthProcAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthProcAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Procurement Department / Assembly Line / Assembly Cell)"
 
-element NorthProcAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProcAssyMakeAssembleBatch
@@ -108,19 +113,20 @@ element NorthProcAssyMakeAssembleBatch
     in: NorthProcAssyMakeAssemblyBatch
     out: NorthProcAssyMakeAssemblyBatch
 
-element NorthProcAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcAssyCheckInspector
     title: "Quality Inspector (North Plant / Procurement Department / Assembly Line / Quality Cell)"
 
-element NorthProcAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProcAssyCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Procurement Department / Assembly Line / Quality Cell)"
 
-element NorthProcAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProcAssyCheckVerifyBatch
@@ -129,19 +135,20 @@ element NorthProcAssyCheckVerifyBatch
     in: NorthProcAssyCheckQualityCert
     out: NorthProcAssyCheckQualityCert
 
-element NorthProcPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcPackPlanPlanner
     title: "Production Planner (North Plant / Procurement Department / Packaging Line / Planning Cell)"
 
-element NorthProcPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProcPackPlanWorkOrder
     title: "Production Work Order (North Plant / Procurement Department / Packaging Line / Planning Cell)"
 
-element NorthProcPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthProcPackPlanScheduleOrder
@@ -150,19 +157,20 @@ element NorthProcPackPlanScheduleOrder
     in: NorthProcPackPlanWorkOrder
     out: NorthProcPackPlanWorkOrder
 
-element NorthProcPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcPackMakeOperator
     title: "Line Operator (North Plant / Procurement Department / Packaging Line / Assembly Cell)"
 
-element NorthProcPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthProcPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Procurement Department / Packaging Line / Assembly Cell)"
 
-element NorthProcPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProcPackMakeAssembleBatch
@@ -171,19 +179,20 @@ element NorthProcPackMakeAssembleBatch
     in: NorthProcPackMakeAssemblyBatch
     out: NorthProcPackMakeAssemblyBatch
 
-element NorthProcPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthProcPackCheckInspector
     title: "Quality Inspector (North Plant / Procurement Department / Packaging Line / Quality Cell)"
 
-element NorthProcPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProcPackCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Procurement Department / Packaging Line / Quality Cell)"
 
-element NorthProcPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProcPackCheckVerifyBatch
@@ -192,19 +201,20 @@ element NorthProcPackCheckVerifyBatch
     in: NorthProcPackCheckQualityCert
     out: NorthProcPackCheckQualityCert
 
-element NorthProdMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdMachPlanPlanner
     title: "Production Planner (North Plant / Production Department / Machining Line / Planning Cell)"
 
-element NorthProdMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProdMachPlanWorkOrder
     title: "Production Work Order (North Plant / Production Department / Machining Line / Planning Cell)"
 
-element NorthProdMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthProdMachPlanScheduleOrder
@@ -213,19 +223,20 @@ element NorthProdMachPlanScheduleOrder
     in: NorthProdMachPlanWorkOrder
     out: NorthProdMachPlanWorkOrder
 
-element NorthProdMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdMachMakeOperator
     title: "Line Operator (North Plant / Production Department / Machining Line / Assembly Cell)"
 
-element NorthProdMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthProdMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Production Department / Machining Line / Assembly Cell)"
 
-element NorthProdMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProdMachMakeAssembleBatch
@@ -234,19 +245,20 @@ element NorthProdMachMakeAssembleBatch
     in: NorthProdMachMakeAssemblyBatch
     out: NorthProdMachMakeAssemblyBatch
 
-element NorthProdMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdMachCheckInspector
     title: "Quality Inspector (North Plant / Production Department / Machining Line / Quality Cell)"
 
-element NorthProdMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProdMachCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Production Department / Machining Line / Quality Cell)"
 
-element NorthProdMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProdMachCheckVerifyBatch
@@ -255,19 +267,20 @@ element NorthProdMachCheckVerifyBatch
     in: NorthProdMachCheckQualityCert
     out: NorthProdMachCheckQualityCert
 
-element NorthProdAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdAssyPlanPlanner
     title: "Production Planner (North Plant / Production Department / Assembly Line / Planning Cell)"
 
-element NorthProdAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProdAssyPlanWorkOrder
     title: "Production Work Order (North Plant / Production Department / Assembly Line / Planning Cell)"
 
-element NorthProdAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthProdAssyPlanScheduleOrder
@@ -276,19 +289,20 @@ element NorthProdAssyPlanScheduleOrder
     in: NorthProdAssyPlanWorkOrder
     out: NorthProdAssyPlanWorkOrder
 
-element NorthProdAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdAssyMakeOperator
     title: "Line Operator (North Plant / Production Department / Assembly Line / Assembly Cell)"
 
-element NorthProdAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthProdAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Production Department / Assembly Line / Assembly Cell)"
 
-element NorthProdAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProdAssyMakeAssembleBatch
@@ -297,19 +311,20 @@ element NorthProdAssyMakeAssembleBatch
     in: NorthProdAssyMakeAssemblyBatch
     out: NorthProdAssyMakeAssemblyBatch
 
-element NorthProdAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdAssyCheckInspector
     title: "Quality Inspector (North Plant / Production Department / Assembly Line / Quality Cell)"
 
-element NorthProdAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProdAssyCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Production Department / Assembly Line / Quality Cell)"
 
-element NorthProdAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProdAssyCheckVerifyBatch
@@ -318,19 +333,20 @@ element NorthProdAssyCheckVerifyBatch
     in: NorthProdAssyCheckQualityCert
     out: NorthProdAssyCheckQualityCert
 
-element NorthProdPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdPackPlanPlanner
     title: "Production Planner (North Plant / Production Department / Packaging Line / Planning Cell)"
 
-element NorthProdPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProdPackPlanWorkOrder
     title: "Production Work Order (North Plant / Production Department / Packaging Line / Planning Cell)"
 
-element NorthProdPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthProdPackPlanScheduleOrder
@@ -339,19 +355,20 @@ element NorthProdPackPlanScheduleOrder
     in: NorthProdPackPlanWorkOrder
     out: NorthProdPackPlanWorkOrder
 
-element NorthProdPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdPackMakeOperator
     title: "Line Operator (North Plant / Production Department / Packaging Line / Assembly Cell)"
 
-element NorthProdPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthProdPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Production Department / Packaging Line / Assembly Cell)"
 
-element NorthProdPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProdPackMakeAssembleBatch
@@ -360,19 +377,20 @@ element NorthProdPackMakeAssembleBatch
     in: NorthProdPackMakeAssemblyBatch
     out: NorthProdPackMakeAssemblyBatch
 
-element NorthProdPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthProdPackCheckInspector
     title: "Quality Inspector (North Plant / Production Department / Packaging Line / Quality Cell)"
 
-element NorthProdPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthProdPackCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Production Department / Packaging Line / Quality Cell)"
 
-element NorthProdPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthProdPackCheckVerifyBatch
@@ -381,19 +399,20 @@ element NorthProdPackCheckVerifyBatch
     in: NorthProdPackCheckQualityCert
     out: NorthProdPackCheckQualityCert
 
-element NorthDistMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistMachPlanPlanner
     title: "Production Planner (North Plant / Distribution Department / Machining Line / Planning Cell)"
 
-element NorthDistMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthDistMachPlanWorkOrder
     title: "Production Work Order (North Plant / Distribution Department / Machining Line / Planning Cell)"
 
-element NorthDistMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthDistMachPlanScheduleOrder
@@ -402,19 +421,20 @@ element NorthDistMachPlanScheduleOrder
     in: NorthDistMachPlanWorkOrder
     out: NorthDistMachPlanWorkOrder
 
-element NorthDistMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistMachMakeOperator
     title: "Line Operator (North Plant / Distribution Department / Machining Line / Assembly Cell)"
 
-element NorthDistMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthDistMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Distribution Department / Machining Line / Assembly Cell)"
 
-element NorthDistMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthDistMachMakeAssembleBatch
@@ -423,19 +443,20 @@ element NorthDistMachMakeAssembleBatch
     in: NorthDistMachMakeAssemblyBatch
     out: NorthDistMachMakeAssemblyBatch
 
-element NorthDistMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistMachCheckInspector
     title: "Quality Inspector (North Plant / Distribution Department / Machining Line / Quality Cell)"
 
-element NorthDistMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthDistMachCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Distribution Department / Machining Line / Quality Cell)"
 
-element NorthDistMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthDistMachCheckVerifyBatch
@@ -444,19 +465,20 @@ element NorthDistMachCheckVerifyBatch
     in: NorthDistMachCheckQualityCert
     out: NorthDistMachCheckQualityCert
 
-element NorthDistAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistAssyPlanPlanner
     title: "Production Planner (North Plant / Distribution Department / Assembly Line / Planning Cell)"
 
-element NorthDistAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthDistAssyPlanWorkOrder
     title: "Production Work Order (North Plant / Distribution Department / Assembly Line / Planning Cell)"
 
-element NorthDistAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthDistAssyPlanScheduleOrder
@@ -465,19 +487,20 @@ element NorthDistAssyPlanScheduleOrder
     in: NorthDistAssyPlanWorkOrder
     out: NorthDistAssyPlanWorkOrder
 
-element NorthDistAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistAssyMakeOperator
     title: "Line Operator (North Plant / Distribution Department / Assembly Line / Assembly Cell)"
 
-element NorthDistAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthDistAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Distribution Department / Assembly Line / Assembly Cell)"
 
-element NorthDistAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthDistAssyMakeAssembleBatch
@@ -486,19 +509,20 @@ element NorthDistAssyMakeAssembleBatch
     in: NorthDistAssyMakeAssemblyBatch
     out: NorthDistAssyMakeAssemblyBatch
 
-element NorthDistAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistAssyCheckInspector
     title: "Quality Inspector (North Plant / Distribution Department / Assembly Line / Quality Cell)"
 
-element NorthDistAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthDistAssyCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Distribution Department / Assembly Line / Quality Cell)"
 
-element NorthDistAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthDistAssyCheckVerifyBatch
@@ -507,19 +531,20 @@ element NorthDistAssyCheckVerifyBatch
     in: NorthDistAssyCheckQualityCert
     out: NorthDistAssyCheckQualityCert
 
-element NorthDistPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistPackPlanPlanner
     title: "Production Planner (North Plant / Distribution Department / Packaging Line / Planning Cell)"
 
-element NorthDistPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthDistPackPlanWorkOrder
     title: "Production Work Order (North Plant / Distribution Department / Packaging Line / Planning Cell)"
 
-element NorthDistPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: NorthDistPackPlanScheduleOrder
@@ -528,19 +553,20 @@ element NorthDistPackPlanScheduleOrder
     in: NorthDistPackPlanWorkOrder
     out: NorthDistPackPlanWorkOrder
 
-element NorthDistPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistPackMakeOperator
     title: "Line Operator (North Plant / Distribution Department / Packaging Line / Assembly Cell)"
 
-element NorthDistPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: NorthDistPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (North Plant / Distribution Department / Packaging Line / Assembly Cell)"
 
-element NorthDistPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: NorthDistPackMakeAssembleBatch
@@ -549,19 +575,20 @@ element NorthDistPackMakeAssembleBatch
     in: NorthDistPackMakeAssemblyBatch
     out: NorthDistPackMakeAssemblyBatch
 
-element NorthDistPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: NorthDistPackCheckInspector
     title: "Quality Inspector (North Plant / Distribution Department / Packaging Line / Quality Cell)"
 
-element NorthDistPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: NorthDistPackCheckQualityCert
     title: "Quality Inspection Certificate (North Plant / Distribution Department / Packaging Line / Quality Cell)"
 
-element NorthDistPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: NorthDistPackCheckVerifyBatch
@@ -570,19 +597,20 @@ element NorthDistPackCheckVerifyBatch
     in: NorthDistPackCheckQualityCert
     out: NorthDistPackCheckQualityCert
 
-element CentralProcMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcMachPlanPlanner
     title: "Production Planner (Central Plant / Procurement Department / Machining Line / Planning Cell)"
 
-element CentralProcMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProcMachPlanWorkOrder
     title: "Production Work Order (Central Plant / Procurement Department / Machining Line / Planning Cell)"
 
-element CentralProcMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralProcMachPlanScheduleOrder
@@ -591,19 +619,20 @@ element CentralProcMachPlanScheduleOrder
     in: CentralProcMachPlanWorkOrder
     out: CentralProcMachPlanWorkOrder
 
-element CentralProcMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcMachMakeOperator
     title: "Line Operator (Central Plant / Procurement Department / Machining Line / Assembly Cell)"
 
-element CentralProcMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralProcMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Procurement Department / Machining Line / Assembly Cell)"
 
-element CentralProcMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProcMachMakeAssembleBatch
@@ -612,19 +641,20 @@ element CentralProcMachMakeAssembleBatch
     in: CentralProcMachMakeAssemblyBatch
     out: CentralProcMachMakeAssemblyBatch
 
-element CentralProcMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcMachCheckInspector
     title: "Quality Inspector (Central Plant / Procurement Department / Machining Line / Quality Cell)"
 
-element CentralProcMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProcMachCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Procurement Department / Machining Line / Quality Cell)"
 
-element CentralProcMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProcMachCheckVerifyBatch
@@ -633,19 +663,20 @@ element CentralProcMachCheckVerifyBatch
     in: CentralProcMachCheckQualityCert
     out: CentralProcMachCheckQualityCert
 
-element CentralProcAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcAssyPlanPlanner
     title: "Production Planner (Central Plant / Procurement Department / Assembly Line / Planning Cell)"
 
-element CentralProcAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProcAssyPlanWorkOrder
     title: "Production Work Order (Central Plant / Procurement Department / Assembly Line / Planning Cell)"
 
-element CentralProcAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralProcAssyPlanScheduleOrder
@@ -654,19 +685,20 @@ element CentralProcAssyPlanScheduleOrder
     in: CentralProcAssyPlanWorkOrder
     out: CentralProcAssyPlanWorkOrder
 
-element CentralProcAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcAssyMakeOperator
     title: "Line Operator (Central Plant / Procurement Department / Assembly Line / Assembly Cell)"
 
-element CentralProcAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralProcAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Procurement Department / Assembly Line / Assembly Cell)"
 
-element CentralProcAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProcAssyMakeAssembleBatch
@@ -675,19 +707,20 @@ element CentralProcAssyMakeAssembleBatch
     in: CentralProcAssyMakeAssemblyBatch
     out: CentralProcAssyMakeAssemblyBatch
 
-element CentralProcAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcAssyCheckInspector
     title: "Quality Inspector (Central Plant / Procurement Department / Assembly Line / Quality Cell)"
 
-element CentralProcAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProcAssyCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Procurement Department / Assembly Line / Quality Cell)"
 
-element CentralProcAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProcAssyCheckVerifyBatch
@@ -696,19 +729,20 @@ element CentralProcAssyCheckVerifyBatch
     in: CentralProcAssyCheckQualityCert
     out: CentralProcAssyCheckQualityCert
 
-element CentralProcPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcPackPlanPlanner
     title: "Production Planner (Central Plant / Procurement Department / Packaging Line / Planning Cell)"
 
-element CentralProcPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProcPackPlanWorkOrder
     title: "Production Work Order (Central Plant / Procurement Department / Packaging Line / Planning Cell)"
 
-element CentralProcPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralProcPackPlanScheduleOrder
@@ -717,19 +751,20 @@ element CentralProcPackPlanScheduleOrder
     in: CentralProcPackPlanWorkOrder
     out: CentralProcPackPlanWorkOrder
 
-element CentralProcPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcPackMakeOperator
     title: "Line Operator (Central Plant / Procurement Department / Packaging Line / Assembly Cell)"
 
-element CentralProcPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralProcPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Procurement Department / Packaging Line / Assembly Cell)"
 
-element CentralProcPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProcPackMakeAssembleBatch
@@ -738,19 +773,20 @@ element CentralProcPackMakeAssembleBatch
     in: CentralProcPackMakeAssemblyBatch
     out: CentralProcPackMakeAssemblyBatch
 
-element CentralProcPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralProcPackCheckInspector
     title: "Quality Inspector (Central Plant / Procurement Department / Packaging Line / Quality Cell)"
 
-element CentralProcPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProcPackCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Procurement Department / Packaging Line / Quality Cell)"
 
-element CentralProcPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProcPackCheckVerifyBatch
@@ -759,19 +795,20 @@ element CentralProcPackCheckVerifyBatch
     in: CentralProcPackCheckQualityCert
     out: CentralProcPackCheckQualityCert
 
-element CentralProdMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdMachPlanPlanner
     title: "Production Planner (Central Plant / Production Department / Machining Line / Planning Cell)"
 
-element CentralProdMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProdMachPlanWorkOrder
     title: "Production Work Order (Central Plant / Production Department / Machining Line / Planning Cell)"
 
-element CentralProdMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralProdMachPlanScheduleOrder
@@ -780,19 +817,20 @@ element CentralProdMachPlanScheduleOrder
     in: CentralProdMachPlanWorkOrder
     out: CentralProdMachPlanWorkOrder
 
-element CentralProdMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdMachMakeOperator
     title: "Line Operator (Central Plant / Production Department / Machining Line / Assembly Cell)"
 
-element CentralProdMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralProdMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Production Department / Machining Line / Assembly Cell)"
 
-element CentralProdMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProdMachMakeAssembleBatch
@@ -801,19 +839,20 @@ element CentralProdMachMakeAssembleBatch
     in: CentralProdMachMakeAssemblyBatch
     out: CentralProdMachMakeAssemblyBatch
 
-element CentralProdMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdMachCheckInspector
     title: "Quality Inspector (Central Plant / Production Department / Machining Line / Quality Cell)"
 
-element CentralProdMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProdMachCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Production Department / Machining Line / Quality Cell)"
 
-element CentralProdMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProdMachCheckVerifyBatch
@@ -822,19 +861,20 @@ element CentralProdMachCheckVerifyBatch
     in: CentralProdMachCheckQualityCert
     out: CentralProdMachCheckQualityCert
 
-element CentralProdAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdAssyPlanPlanner
     title: "Production Planner (Central Plant / Production Department / Assembly Line / Planning Cell)"
 
-element CentralProdAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProdAssyPlanWorkOrder
     title: "Production Work Order (Central Plant / Production Department / Assembly Line / Planning Cell)"
 
-element CentralProdAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralProdAssyPlanScheduleOrder
@@ -843,19 +883,20 @@ element CentralProdAssyPlanScheduleOrder
     in: CentralProdAssyPlanWorkOrder
     out: CentralProdAssyPlanWorkOrder
 
-element CentralProdAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdAssyMakeOperator
     title: "Line Operator (Central Plant / Production Department / Assembly Line / Assembly Cell)"
 
-element CentralProdAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralProdAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Production Department / Assembly Line / Assembly Cell)"
 
-element CentralProdAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProdAssyMakeAssembleBatch
@@ -864,19 +905,20 @@ element CentralProdAssyMakeAssembleBatch
     in: CentralProdAssyMakeAssemblyBatch
     out: CentralProdAssyMakeAssemblyBatch
 
-element CentralProdAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdAssyCheckInspector
     title: "Quality Inspector (Central Plant / Production Department / Assembly Line / Quality Cell)"
 
-element CentralProdAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProdAssyCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Production Department / Assembly Line / Quality Cell)"
 
-element CentralProdAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProdAssyCheckVerifyBatch
@@ -885,19 +927,20 @@ element CentralProdAssyCheckVerifyBatch
     in: CentralProdAssyCheckQualityCert
     out: CentralProdAssyCheckQualityCert
 
-element CentralProdPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdPackPlanPlanner
     title: "Production Planner (Central Plant / Production Department / Packaging Line / Planning Cell)"
 
-element CentralProdPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProdPackPlanWorkOrder
     title: "Production Work Order (Central Plant / Production Department / Packaging Line / Planning Cell)"
 
-element CentralProdPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralProdPackPlanScheduleOrder
@@ -906,19 +949,20 @@ element CentralProdPackPlanScheduleOrder
     in: CentralProdPackPlanWorkOrder
     out: CentralProdPackPlanWorkOrder
 
-element CentralProdPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdPackMakeOperator
     title: "Line Operator (Central Plant / Production Department / Packaging Line / Assembly Cell)"
 
-element CentralProdPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralProdPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Production Department / Packaging Line / Assembly Cell)"
 
-element CentralProdPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProdPackMakeAssembleBatch
@@ -927,19 +971,20 @@ element CentralProdPackMakeAssembleBatch
     in: CentralProdPackMakeAssemblyBatch
     out: CentralProdPackMakeAssemblyBatch
 
-element CentralProdPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralProdPackCheckInspector
     title: "Quality Inspector (Central Plant / Production Department / Packaging Line / Quality Cell)"
 
-element CentralProdPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralProdPackCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Production Department / Packaging Line / Quality Cell)"
 
-element CentralProdPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralProdPackCheckVerifyBatch
@@ -948,19 +993,20 @@ element CentralProdPackCheckVerifyBatch
     in: CentralProdPackCheckQualityCert
     out: CentralProdPackCheckQualityCert
 
-element CentralDistMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistMachPlanPlanner
     title: "Production Planner (Central Plant / Distribution Department / Machining Line / Planning Cell)"
 
-element CentralDistMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralDistMachPlanWorkOrder
     title: "Production Work Order (Central Plant / Distribution Department / Machining Line / Planning Cell)"
 
-element CentralDistMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralDistMachPlanScheduleOrder
@@ -969,19 +1015,20 @@ element CentralDistMachPlanScheduleOrder
     in: CentralDistMachPlanWorkOrder
     out: CentralDistMachPlanWorkOrder
 
-element CentralDistMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistMachMakeOperator
     title: "Line Operator (Central Plant / Distribution Department / Machining Line / Assembly Cell)"
 
-element CentralDistMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralDistMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Distribution Department / Machining Line / Assembly Cell)"
 
-element CentralDistMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralDistMachMakeAssembleBatch
@@ -990,19 +1037,20 @@ element CentralDistMachMakeAssembleBatch
     in: CentralDistMachMakeAssemblyBatch
     out: CentralDistMachMakeAssemblyBatch
 
-element CentralDistMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistMachCheckInspector
     title: "Quality Inspector (Central Plant / Distribution Department / Machining Line / Quality Cell)"
 
-element CentralDistMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralDistMachCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Distribution Department / Machining Line / Quality Cell)"
 
-element CentralDistMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralDistMachCheckVerifyBatch
@@ -1011,19 +1059,20 @@ element CentralDistMachCheckVerifyBatch
     in: CentralDistMachCheckQualityCert
     out: CentralDistMachCheckQualityCert
 
-element CentralDistAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistAssyPlanPlanner
     title: "Production Planner (Central Plant / Distribution Department / Assembly Line / Planning Cell)"
 
-element CentralDistAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralDistAssyPlanWorkOrder
     title: "Production Work Order (Central Plant / Distribution Department / Assembly Line / Planning Cell)"
 
-element CentralDistAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralDistAssyPlanScheduleOrder
@@ -1032,19 +1081,20 @@ element CentralDistAssyPlanScheduleOrder
     in: CentralDistAssyPlanWorkOrder
     out: CentralDistAssyPlanWorkOrder
 
-element CentralDistAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistAssyMakeOperator
     title: "Line Operator (Central Plant / Distribution Department / Assembly Line / Assembly Cell)"
 
-element CentralDistAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralDistAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Distribution Department / Assembly Line / Assembly Cell)"
 
-element CentralDistAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralDistAssyMakeAssembleBatch
@@ -1053,19 +1103,20 @@ element CentralDistAssyMakeAssembleBatch
     in: CentralDistAssyMakeAssemblyBatch
     out: CentralDistAssyMakeAssemblyBatch
 
-element CentralDistAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistAssyCheckInspector
     title: "Quality Inspector (Central Plant / Distribution Department / Assembly Line / Quality Cell)"
 
-element CentralDistAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralDistAssyCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Distribution Department / Assembly Line / Quality Cell)"
 
-element CentralDistAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralDistAssyCheckVerifyBatch
@@ -1074,19 +1125,20 @@ element CentralDistAssyCheckVerifyBatch
     in: CentralDistAssyCheckQualityCert
     out: CentralDistAssyCheckQualityCert
 
-element CentralDistPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistPackPlanPlanner
     title: "Production Planner (Central Plant / Distribution Department / Packaging Line / Planning Cell)"
 
-element CentralDistPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralDistPackPlanWorkOrder
     title: "Production Work Order (Central Plant / Distribution Department / Packaging Line / Planning Cell)"
 
-element CentralDistPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: CentralDistPackPlanScheduleOrder
@@ -1095,19 +1147,20 @@ element CentralDistPackPlanScheduleOrder
     in: CentralDistPackPlanWorkOrder
     out: CentralDistPackPlanWorkOrder
 
-element CentralDistPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistPackMakeOperator
     title: "Line Operator (Central Plant / Distribution Department / Packaging Line / Assembly Cell)"
 
-element CentralDistPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: CentralDistPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Central Plant / Distribution Department / Packaging Line / Assembly Cell)"
 
-element CentralDistPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: CentralDistPackMakeAssembleBatch
@@ -1116,19 +1169,20 @@ element CentralDistPackMakeAssembleBatch
     in: CentralDistPackMakeAssemblyBatch
     out: CentralDistPackMakeAssemblyBatch
 
-element CentralDistPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: CentralDistPackCheckInspector
     title: "Quality Inspector (Central Plant / Distribution Department / Packaging Line / Quality Cell)"
 
-element CentralDistPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: CentralDistPackCheckQualityCert
     title: "Quality Inspection Certificate (Central Plant / Distribution Department / Packaging Line / Quality Cell)"
 
-element CentralDistPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: CentralDistPackCheckVerifyBatch
@@ -1137,19 +1191,20 @@ element CentralDistPackCheckVerifyBatch
     in: CentralDistPackCheckQualityCert
     out: CentralDistPackCheckQualityCert
 
-element SouthProcMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcMachPlanPlanner
     title: "Production Planner (South Plant / Procurement Department / Machining Line / Planning Cell)"
 
-element SouthProcMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProcMachPlanWorkOrder
     title: "Production Work Order (South Plant / Procurement Department / Machining Line / Planning Cell)"
 
-element SouthProcMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthProcMachPlanScheduleOrder
@@ -1158,19 +1213,20 @@ element SouthProcMachPlanScheduleOrder
     in: SouthProcMachPlanWorkOrder
     out: SouthProcMachPlanWorkOrder
 
-element SouthProcMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcMachMakeOperator
     title: "Line Operator (South Plant / Procurement Department / Machining Line / Assembly Cell)"
 
-element SouthProcMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthProcMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Procurement Department / Machining Line / Assembly Cell)"
 
-element SouthProcMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProcMachMakeAssembleBatch
@@ -1179,19 +1235,20 @@ element SouthProcMachMakeAssembleBatch
     in: SouthProcMachMakeAssemblyBatch
     out: SouthProcMachMakeAssemblyBatch
 
-element SouthProcMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcMachCheckInspector
     title: "Quality Inspector (South Plant / Procurement Department / Machining Line / Quality Cell)"
 
-element SouthProcMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProcMachCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Procurement Department / Machining Line / Quality Cell)"
 
-element SouthProcMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProcMachCheckVerifyBatch
@@ -1200,19 +1257,20 @@ element SouthProcMachCheckVerifyBatch
     in: SouthProcMachCheckQualityCert
     out: SouthProcMachCheckQualityCert
 
-element SouthProcAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcAssyPlanPlanner
     title: "Production Planner (South Plant / Procurement Department / Assembly Line / Planning Cell)"
 
-element SouthProcAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProcAssyPlanWorkOrder
     title: "Production Work Order (South Plant / Procurement Department / Assembly Line / Planning Cell)"
 
-element SouthProcAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthProcAssyPlanScheduleOrder
@@ -1221,19 +1279,20 @@ element SouthProcAssyPlanScheduleOrder
     in: SouthProcAssyPlanWorkOrder
     out: SouthProcAssyPlanWorkOrder
 
-element SouthProcAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcAssyMakeOperator
     title: "Line Operator (South Plant / Procurement Department / Assembly Line / Assembly Cell)"
 
-element SouthProcAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthProcAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Procurement Department / Assembly Line / Assembly Cell)"
 
-element SouthProcAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProcAssyMakeAssembleBatch
@@ -1242,19 +1301,20 @@ element SouthProcAssyMakeAssembleBatch
     in: SouthProcAssyMakeAssemblyBatch
     out: SouthProcAssyMakeAssemblyBatch
 
-element SouthProcAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcAssyCheckInspector
     title: "Quality Inspector (South Plant / Procurement Department / Assembly Line / Quality Cell)"
 
-element SouthProcAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProcAssyCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Procurement Department / Assembly Line / Quality Cell)"
 
-element SouthProcAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProcAssyCheckVerifyBatch
@@ -1263,19 +1323,20 @@ element SouthProcAssyCheckVerifyBatch
     in: SouthProcAssyCheckQualityCert
     out: SouthProcAssyCheckQualityCert
 
-element SouthProcPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcPackPlanPlanner
     title: "Production Planner (South Plant / Procurement Department / Packaging Line / Planning Cell)"
 
-element SouthProcPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProcPackPlanWorkOrder
     title: "Production Work Order (South Plant / Procurement Department / Packaging Line / Planning Cell)"
 
-element SouthProcPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthProcPackPlanScheduleOrder
@@ -1284,19 +1345,20 @@ element SouthProcPackPlanScheduleOrder
     in: SouthProcPackPlanWorkOrder
     out: SouthProcPackPlanWorkOrder
 
-element SouthProcPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcPackMakeOperator
     title: "Line Operator (South Plant / Procurement Department / Packaging Line / Assembly Cell)"
 
-element SouthProcPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthProcPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Procurement Department / Packaging Line / Assembly Cell)"
 
-element SouthProcPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProcPackMakeAssembleBatch
@@ -1305,19 +1367,20 @@ element SouthProcPackMakeAssembleBatch
     in: SouthProcPackMakeAssemblyBatch
     out: SouthProcPackMakeAssemblyBatch
 
-element SouthProcPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthProcPackCheckInspector
     title: "Quality Inspector (South Plant / Procurement Department / Packaging Line / Quality Cell)"
 
-element SouthProcPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProcPackCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Procurement Department / Packaging Line / Quality Cell)"
 
-element SouthProcPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProcPackCheckVerifyBatch
@@ -1326,19 +1389,20 @@ element SouthProcPackCheckVerifyBatch
     in: SouthProcPackCheckQualityCert
     out: SouthProcPackCheckQualityCert
 
-element SouthProdMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdMachPlanPlanner
     title: "Production Planner (South Plant / Production Department / Machining Line / Planning Cell)"
 
-element SouthProdMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProdMachPlanWorkOrder
     title: "Production Work Order (South Plant / Production Department / Machining Line / Planning Cell)"
 
-element SouthProdMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthProdMachPlanScheduleOrder
@@ -1347,19 +1411,20 @@ element SouthProdMachPlanScheduleOrder
     in: SouthProdMachPlanWorkOrder
     out: SouthProdMachPlanWorkOrder
 
-element SouthProdMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdMachMakeOperator
     title: "Line Operator (South Plant / Production Department / Machining Line / Assembly Cell)"
 
-element SouthProdMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthProdMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Production Department / Machining Line / Assembly Cell)"
 
-element SouthProdMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProdMachMakeAssembleBatch
@@ -1368,19 +1433,20 @@ element SouthProdMachMakeAssembleBatch
     in: SouthProdMachMakeAssemblyBatch
     out: SouthProdMachMakeAssemblyBatch
 
-element SouthProdMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdMachCheckInspector
     title: "Quality Inspector (South Plant / Production Department / Machining Line / Quality Cell)"
 
-element SouthProdMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProdMachCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Production Department / Machining Line / Quality Cell)"
 
-element SouthProdMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProdMachCheckVerifyBatch
@@ -1389,19 +1455,20 @@ element SouthProdMachCheckVerifyBatch
     in: SouthProdMachCheckQualityCert
     out: SouthProdMachCheckQualityCert
 
-element SouthProdAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdAssyPlanPlanner
     title: "Production Planner (South Plant / Production Department / Assembly Line / Planning Cell)"
 
-element SouthProdAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProdAssyPlanWorkOrder
     title: "Production Work Order (South Plant / Production Department / Assembly Line / Planning Cell)"
 
-element SouthProdAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthProdAssyPlanScheduleOrder
@@ -1410,19 +1477,20 @@ element SouthProdAssyPlanScheduleOrder
     in: SouthProdAssyPlanWorkOrder
     out: SouthProdAssyPlanWorkOrder
 
-element SouthProdAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdAssyMakeOperator
     title: "Line Operator (South Plant / Production Department / Assembly Line / Assembly Cell)"
 
-element SouthProdAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthProdAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Production Department / Assembly Line / Assembly Cell)"
 
-element SouthProdAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProdAssyMakeAssembleBatch
@@ -1431,19 +1499,20 @@ element SouthProdAssyMakeAssembleBatch
     in: SouthProdAssyMakeAssemblyBatch
     out: SouthProdAssyMakeAssemblyBatch
 
-element SouthProdAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdAssyCheckInspector
     title: "Quality Inspector (South Plant / Production Department / Assembly Line / Quality Cell)"
 
-element SouthProdAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProdAssyCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Production Department / Assembly Line / Quality Cell)"
 
-element SouthProdAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProdAssyCheckVerifyBatch
@@ -1452,19 +1521,20 @@ element SouthProdAssyCheckVerifyBatch
     in: SouthProdAssyCheckQualityCert
     out: SouthProdAssyCheckQualityCert
 
-element SouthProdPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdPackPlanPlanner
     title: "Production Planner (South Plant / Production Department / Packaging Line / Planning Cell)"
 
-element SouthProdPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProdPackPlanWorkOrder
     title: "Production Work Order (South Plant / Production Department / Packaging Line / Planning Cell)"
 
-element SouthProdPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthProdPackPlanScheduleOrder
@@ -1473,19 +1543,20 @@ element SouthProdPackPlanScheduleOrder
     in: SouthProdPackPlanWorkOrder
     out: SouthProdPackPlanWorkOrder
 
-element SouthProdPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdPackMakeOperator
     title: "Line Operator (South Plant / Production Department / Packaging Line / Assembly Cell)"
 
-element SouthProdPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthProdPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Production Department / Packaging Line / Assembly Cell)"
 
-element SouthProdPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProdPackMakeAssembleBatch
@@ -1494,19 +1565,20 @@ element SouthProdPackMakeAssembleBatch
     in: SouthProdPackMakeAssemblyBatch
     out: SouthProdPackMakeAssemblyBatch
 
-element SouthProdPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthProdPackCheckInspector
     title: "Quality Inspector (South Plant / Production Department / Packaging Line / Quality Cell)"
 
-element SouthProdPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthProdPackCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Production Department / Packaging Line / Quality Cell)"
 
-element SouthProdPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthProdPackCheckVerifyBatch
@@ -1515,19 +1587,20 @@ element SouthProdPackCheckVerifyBatch
     in: SouthProdPackCheckQualityCert
     out: SouthProdPackCheckQualityCert
 
-element SouthDistMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistMachPlanPlanner
     title: "Production Planner (South Plant / Distribution Department / Machining Line / Planning Cell)"
 
-element SouthDistMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthDistMachPlanWorkOrder
     title: "Production Work Order (South Plant / Distribution Department / Machining Line / Planning Cell)"
 
-element SouthDistMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthDistMachPlanScheduleOrder
@@ -1536,19 +1609,20 @@ element SouthDistMachPlanScheduleOrder
     in: SouthDistMachPlanWorkOrder
     out: SouthDistMachPlanWorkOrder
 
-element SouthDistMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistMachMakeOperator
     title: "Line Operator (South Plant / Distribution Department / Machining Line / Assembly Cell)"
 
-element SouthDistMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthDistMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Distribution Department / Machining Line / Assembly Cell)"
 
-element SouthDistMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthDistMachMakeAssembleBatch
@@ -1557,19 +1631,20 @@ element SouthDistMachMakeAssembleBatch
     in: SouthDistMachMakeAssemblyBatch
     out: SouthDistMachMakeAssemblyBatch
 
-element SouthDistMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistMachCheckInspector
     title: "Quality Inspector (South Plant / Distribution Department / Machining Line / Quality Cell)"
 
-element SouthDistMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthDistMachCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Distribution Department / Machining Line / Quality Cell)"
 
-element SouthDistMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthDistMachCheckVerifyBatch
@@ -1578,19 +1653,20 @@ element SouthDistMachCheckVerifyBatch
     in: SouthDistMachCheckQualityCert
     out: SouthDistMachCheckQualityCert
 
-element SouthDistAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistAssyPlanPlanner
     title: "Production Planner (South Plant / Distribution Department / Assembly Line / Planning Cell)"
 
-element SouthDistAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthDistAssyPlanWorkOrder
     title: "Production Work Order (South Plant / Distribution Department / Assembly Line / Planning Cell)"
 
-element SouthDistAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthDistAssyPlanScheduleOrder
@@ -1599,19 +1675,20 @@ element SouthDistAssyPlanScheduleOrder
     in: SouthDistAssyPlanWorkOrder
     out: SouthDistAssyPlanWorkOrder
 
-element SouthDistAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistAssyMakeOperator
     title: "Line Operator (South Plant / Distribution Department / Assembly Line / Assembly Cell)"
 
-element SouthDistAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthDistAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Distribution Department / Assembly Line / Assembly Cell)"
 
-element SouthDistAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthDistAssyMakeAssembleBatch
@@ -1620,19 +1697,20 @@ element SouthDistAssyMakeAssembleBatch
     in: SouthDistAssyMakeAssemblyBatch
     out: SouthDistAssyMakeAssemblyBatch
 
-element SouthDistAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistAssyCheckInspector
     title: "Quality Inspector (South Plant / Distribution Department / Assembly Line / Quality Cell)"
 
-element SouthDistAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthDistAssyCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Distribution Department / Assembly Line / Quality Cell)"
 
-element SouthDistAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthDistAssyCheckVerifyBatch
@@ -1641,19 +1719,20 @@ element SouthDistAssyCheckVerifyBatch
     in: SouthDistAssyCheckQualityCert
     out: SouthDistAssyCheckQualityCert
 
-element SouthDistPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistPackPlanPlanner
     title: "Production Planner (South Plant / Distribution Department / Packaging Line / Planning Cell)"
 
-element SouthDistPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthDistPackPlanWorkOrder
     title: "Production Work Order (South Plant / Distribution Department / Packaging Line / Planning Cell)"
 
-element SouthDistPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: SouthDistPackPlanScheduleOrder
@@ -1662,19 +1741,20 @@ element SouthDistPackPlanScheduleOrder
     in: SouthDistPackPlanWorkOrder
     out: SouthDistPackPlanWorkOrder
 
-element SouthDistPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistPackMakeOperator
     title: "Line Operator (South Plant / Distribution Department / Packaging Line / Assembly Cell)"
 
-element SouthDistPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: SouthDistPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (South Plant / Distribution Department / Packaging Line / Assembly Cell)"
 
-element SouthDistPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: SouthDistPackMakeAssembleBatch
@@ -1683,19 +1763,20 @@ element SouthDistPackMakeAssembleBatch
     in: SouthDistPackMakeAssemblyBatch
     out: SouthDistPackMakeAssemblyBatch
 
-element SouthDistPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: SouthDistPackCheckInspector
     title: "Quality Inspector (South Plant / Distribution Department / Packaging Line / Quality Cell)"
 
-element SouthDistPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: SouthDistPackCheckQualityCert
     title: "Quality Inspection Certificate (South Plant / Distribution Department / Packaging Line / Quality Cell)"
 
-element SouthDistPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: SouthDistPackCheckVerifyBatch

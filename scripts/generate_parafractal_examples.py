@@ -74,12 +74,13 @@ TIERS: list[tuple[str, tuple[tuple[str, str], tuple[str, str], tuple[str, str]]]
     ),
 ]
 
-CELL_TEMPLATES: dict[str, tuple[str, str, str, str, str, str]] = {
+CELL_TEMPLATES: dict[str, tuple[str, str, str, str, str, str, str]] = {
     "Plan": (
         "Planner",
         "Production Planner",
         "WorkOrder",
         "Production Work Order",
+        "memory",
         "ScheduleOrder",
         "Schedules production work order for execution",
     ),
@@ -88,6 +89,7 @@ CELL_TEMPLATES: dict[str, tuple[str, str, str, str, str, str]] = {
         "Line Operator",
         "AssemblyBatch",
         "Manufactured Assembly Batch",
+        "matter",
         "AssembleBatch",
         "Executes assembly transformation on production batch",
     ),
@@ -96,6 +98,7 @@ CELL_TEMPLATES: dict[str, tuple[str, str, str, str, str, str]] = {
         "Quality Inspector",
         "QualityCert",
         "Quality Inspection Certificate",
+        "memory",
         "VerifyBatch",
         "Verifies batch compliance and issues quality certificate",
     ),
@@ -148,7 +151,7 @@ def render_level(level: int) -> str:
 
     for combo in combos:
         cell_code = combo[-1][0]
-        subj_base, subj_label, obj_base, obj_label, act_base, act_label = CELL_TEMPLATES[cell_code]
+        subj_base, subj_label, obj_base, obj_label, obj_category, act_base, act_label = CELL_TEMPLATES[cell_code]
         prefix = "".join(code for code, _ in combo) if level > 1 else "Cell1"
         scope_label = " / ".join(label for _, label in combo)
 
@@ -158,19 +161,20 @@ def render_level(level: int) -> str:
 
         lines.extend(
             [
-                f"element {subj_id}",
+                "element",
                 '    class: "Subject"',
                 '    type: "Subject"',
                 f"    name: {subj_id}",
                 f'    title: "{subj_label} ({scope_label})"',
                 "",
-                f"element {obj_id}",
+                "element",
                 '    class: "Object"',
                 '    type: "Object"',
+                f'    category: "{obj_category}"',
                 f"    name: {obj_id}",
                 f'    title: "{obj_label} ({scope_label})"',
                 "",
-                f"element {act_id}",
+                "element",
                 '    class: "Action"',
                 '    type: "Action"',
                 f"    name: {act_id}",

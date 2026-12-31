@@ -3,19 +3,20 @@ soter v1
 # 9 SVO triads (3^3 = 27 elements): 3 production lines × 3 cells.
 # Parafractal scale: 3^3 = 27 elements (9 SVO triads)
 
-element MachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: MachPlanPlanner
     title: "Production Planner (Machining Line / Planning Cell)"
 
-element MachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: MachPlanWorkOrder
     title: "Production Work Order (Machining Line / Planning Cell)"
 
-element MachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: MachPlanScheduleOrder
@@ -24,19 +25,20 @@ element MachPlanScheduleOrder
     in: MachPlanWorkOrder
     out: MachPlanWorkOrder
 
-element MachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: MachMakeOperator
     title: "Line Operator (Machining Line / Assembly Cell)"
 
-element MachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: MachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Machining Line / Assembly Cell)"
 
-element MachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: MachMakeAssembleBatch
@@ -45,19 +47,20 @@ element MachMakeAssembleBatch
     in: MachMakeAssemblyBatch
     out: MachMakeAssemblyBatch
 
-element MachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: MachCheckInspector
     title: "Quality Inspector (Machining Line / Quality Cell)"
 
-element MachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: MachCheckQualityCert
     title: "Quality Inspection Certificate (Machining Line / Quality Cell)"
 
-element MachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: MachCheckVerifyBatch
@@ -66,19 +69,20 @@ element MachCheckVerifyBatch
     in: MachCheckQualityCert
     out: MachCheckQualityCert
 
-element AssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: AssyPlanPlanner
     title: "Production Planner (Assembly Line / Planning Cell)"
 
-element AssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: AssyPlanWorkOrder
     title: "Production Work Order (Assembly Line / Planning Cell)"
 
-element AssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: AssyPlanScheduleOrder
@@ -87,19 +91,20 @@ element AssyPlanScheduleOrder
     in: AssyPlanWorkOrder
     out: AssyPlanWorkOrder
 
-element AssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: AssyMakeOperator
     title: "Line Operator (Assembly Line / Assembly Cell)"
 
-element AssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: AssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Assembly Line / Assembly Cell)"
 
-element AssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: AssyMakeAssembleBatch
@@ -108,19 +113,20 @@ element AssyMakeAssembleBatch
     in: AssyMakeAssemblyBatch
     out: AssyMakeAssemblyBatch
 
-element AssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: AssyCheckInspector
     title: "Quality Inspector (Assembly Line / Quality Cell)"
 
-element AssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: AssyCheckQualityCert
     title: "Quality Inspection Certificate (Assembly Line / Quality Cell)"
 
-element AssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: AssyCheckVerifyBatch
@@ -129,19 +135,20 @@ element AssyCheckVerifyBatch
     in: AssyCheckQualityCert
     out: AssyCheckQualityCert
 
-element PackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: PackPlanPlanner
     title: "Production Planner (Packaging Line / Planning Cell)"
 
-element PackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: PackPlanWorkOrder
     title: "Production Work Order (Packaging Line / Planning Cell)"
 
-element PackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: PackPlanScheduleOrder
@@ -150,19 +157,20 @@ element PackPlanScheduleOrder
     in: PackPlanWorkOrder
     out: PackPlanWorkOrder
 
-element PackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: PackMakeOperator
     title: "Line Operator (Packaging Line / Assembly Cell)"
 
-element PackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: PackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Packaging Line / Assembly Cell)"
 
-element PackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: PackMakeAssembleBatch
@@ -171,19 +179,20 @@ element PackMakeAssembleBatch
     in: PackMakeAssemblyBatch
     out: PackMakeAssemblyBatch
 
-element PackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: PackCheckInspector
     title: "Quality Inspector (Packaging Line / Quality Cell)"
 
-element PackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: PackCheckQualityCert
     title: "Quality Inspection Certificate (Packaging Line / Quality Cell)"
 
-element PackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: PackCheckVerifyBatch

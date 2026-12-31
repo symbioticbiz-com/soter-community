@@ -2,6 +2,13 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.10] - 2026-12-31
+
+### Changed
+
+* Updated parafractal example generator (`scripts/generate_parafractal_examples.py`) and regenerated `examples/level1_3.model` .. `examples/level7_2187.model` with explicit Object `category` (`memory`/`matter`) and canonical bare `element` headers so all 7 levels pass both normal and `Strict lint` modes with 0 errors and 0 warnings.
+* Extended `tests/test_community_examples.py` to verify both `strict=False` and `strict=True` modes and assert that diagnostic messages never expose raw `lint_*` i18n keys.
+
 ## [1.0.9] - 2026-12-31
 
 ### Changed

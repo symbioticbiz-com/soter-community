@@ -3,19 +3,20 @@ soter v1
 # 27 SVO triads (3^4 = 81 elements): 3 departments × 3 lines × 3 cells.
 # Parafractal scale: 3^4 = 81 elements (27 SVO triads)
 
-element ProcMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: ProcMachPlanPlanner
     title: "Production Planner (Procurement Department / Machining Line / Planning Cell)"
 
-element ProcMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProcMachPlanWorkOrder
     title: "Production Work Order (Procurement Department / Machining Line / Planning Cell)"
 
-element ProcMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: ProcMachPlanScheduleOrder
@@ -24,19 +25,20 @@ element ProcMachPlanScheduleOrder
     in: ProcMachPlanWorkOrder
     out: ProcMachPlanWorkOrder
 
-element ProcMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: ProcMachMakeOperator
     title: "Line Operator (Procurement Department / Machining Line / Assembly Cell)"
 
-element ProcMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: ProcMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Procurement Department / Machining Line / Assembly Cell)"
 
-element ProcMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: ProcMachMakeAssembleBatch
@@ -45,19 +47,20 @@ element ProcMachMakeAssembleBatch
     in: ProcMachMakeAssemblyBatch
     out: ProcMachMakeAssemblyBatch
 
-element ProcMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: ProcMachCheckInspector
     title: "Quality Inspector (Procurement Department / Machining Line / Quality Cell)"
 
-element ProcMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProcMachCheckQualityCert
     title: "Quality Inspection Certificate (Procurement Department / Machining Line / Quality Cell)"
 
-element ProcMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: ProcMachCheckVerifyBatch
@@ -66,19 +69,20 @@ element ProcMachCheckVerifyBatch
     in: ProcMachCheckQualityCert
     out: ProcMachCheckQualityCert
 
-element ProcAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: ProcAssyPlanPlanner
     title: "Production Planner (Procurement Department / Assembly Line / Planning Cell)"
 
-element ProcAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProcAssyPlanWorkOrder
     title: "Production Work Order (Procurement Department / Assembly Line / Planning Cell)"
 
-element ProcAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: ProcAssyPlanScheduleOrder
@@ -87,19 +91,20 @@ element ProcAssyPlanScheduleOrder
     in: ProcAssyPlanWorkOrder
     out: ProcAssyPlanWorkOrder
 
-element ProcAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: ProcAssyMakeOperator
     title: "Line Operator (Procurement Department / Assembly Line / Assembly Cell)"
 
-element ProcAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: ProcAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Procurement Department / Assembly Line / Assembly Cell)"
 
-element ProcAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: ProcAssyMakeAssembleBatch
@@ -108,19 +113,20 @@ element ProcAssyMakeAssembleBatch
     in: ProcAssyMakeAssemblyBatch
     out: ProcAssyMakeAssemblyBatch
 
-element ProcAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: ProcAssyCheckInspector
     title: "Quality Inspector (Procurement Department / Assembly Line / Quality Cell)"
 
-element ProcAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProcAssyCheckQualityCert
     title: "Quality Inspection Certificate (Procurement Department / Assembly Line / Quality Cell)"
 
-element ProcAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: ProcAssyCheckVerifyBatch
@@ -129,19 +135,20 @@ element ProcAssyCheckVerifyBatch
     in: ProcAssyCheckQualityCert
     out: ProcAssyCheckQualityCert
 
-element ProcPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: ProcPackPlanPlanner
     title: "Production Planner (Procurement Department / Packaging Line / Planning Cell)"
 
-element ProcPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProcPackPlanWorkOrder
     title: "Production Work Order (Procurement Department / Packaging Line / Planning Cell)"
 
-element ProcPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: ProcPackPlanScheduleOrder
@@ -150,19 +157,20 @@ element ProcPackPlanScheduleOrder
     in: ProcPackPlanWorkOrder
     out: ProcPackPlanWorkOrder
 
-element ProcPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: ProcPackMakeOperator
     title: "Line Operator (Procurement Department / Packaging Line / Assembly Cell)"
 
-element ProcPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: ProcPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Procurement Department / Packaging Line / Assembly Cell)"
 
-element ProcPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: ProcPackMakeAssembleBatch
@@ -171,19 +179,20 @@ element ProcPackMakeAssembleBatch
     in: ProcPackMakeAssemblyBatch
     out: ProcPackMakeAssemblyBatch
 
-element ProcPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: ProcPackCheckInspector
     title: "Quality Inspector (Procurement Department / Packaging Line / Quality Cell)"
 
-element ProcPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProcPackCheckQualityCert
     title: "Quality Inspection Certificate (Procurement Department / Packaging Line / Quality Cell)"
 
-element ProcPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: ProcPackCheckVerifyBatch
@@ -192,19 +201,20 @@ element ProcPackCheckVerifyBatch
     in: ProcPackCheckQualityCert
     out: ProcPackCheckQualityCert
 
-element ProdMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: ProdMachPlanPlanner
     title: "Production Planner (Production Department / Machining Line / Planning Cell)"
 
-element ProdMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProdMachPlanWorkOrder
     title: "Production Work Order (Production Department / Machining Line / Planning Cell)"
 
-element ProdMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: ProdMachPlanScheduleOrder
@@ -213,19 +223,20 @@ element ProdMachPlanScheduleOrder
     in: ProdMachPlanWorkOrder
     out: ProdMachPlanWorkOrder
 
-element ProdMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: ProdMachMakeOperator
     title: "Line Operator (Production Department / Machining Line / Assembly Cell)"
 
-element ProdMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: ProdMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Production Department / Machining Line / Assembly Cell)"
 
-element ProdMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: ProdMachMakeAssembleBatch
@@ -234,19 +245,20 @@ element ProdMachMakeAssembleBatch
     in: ProdMachMakeAssemblyBatch
     out: ProdMachMakeAssemblyBatch
 
-element ProdMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: ProdMachCheckInspector
     title: "Quality Inspector (Production Department / Machining Line / Quality Cell)"
 
-element ProdMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProdMachCheckQualityCert
     title: "Quality Inspection Certificate (Production Department / Machining Line / Quality Cell)"
 
-element ProdMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: ProdMachCheckVerifyBatch
@@ -255,19 +267,20 @@ element ProdMachCheckVerifyBatch
     in: ProdMachCheckQualityCert
     out: ProdMachCheckQualityCert
 
-element ProdAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: ProdAssyPlanPlanner
     title: "Production Planner (Production Department / Assembly Line / Planning Cell)"
 
-element ProdAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProdAssyPlanWorkOrder
     title: "Production Work Order (Production Department / Assembly Line / Planning Cell)"
 
-element ProdAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: ProdAssyPlanScheduleOrder
@@ -276,19 +289,20 @@ element ProdAssyPlanScheduleOrder
     in: ProdAssyPlanWorkOrder
     out: ProdAssyPlanWorkOrder
 
-element ProdAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: ProdAssyMakeOperator
     title: "Line Operator (Production Department / Assembly Line / Assembly Cell)"
 
-element ProdAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: ProdAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Production Department / Assembly Line / Assembly Cell)"
 
-element ProdAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: ProdAssyMakeAssembleBatch
@@ -297,19 +311,20 @@ element ProdAssyMakeAssembleBatch
     in: ProdAssyMakeAssemblyBatch
     out: ProdAssyMakeAssemblyBatch
 
-element ProdAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: ProdAssyCheckInspector
     title: "Quality Inspector (Production Department / Assembly Line / Quality Cell)"
 
-element ProdAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProdAssyCheckQualityCert
     title: "Quality Inspection Certificate (Production Department / Assembly Line / Quality Cell)"
 
-element ProdAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: ProdAssyCheckVerifyBatch
@@ -318,19 +333,20 @@ element ProdAssyCheckVerifyBatch
     in: ProdAssyCheckQualityCert
     out: ProdAssyCheckQualityCert
 
-element ProdPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: ProdPackPlanPlanner
     title: "Production Planner (Production Department / Packaging Line / Planning Cell)"
 
-element ProdPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProdPackPlanWorkOrder
     title: "Production Work Order (Production Department / Packaging Line / Planning Cell)"
 
-element ProdPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: ProdPackPlanScheduleOrder
@@ -339,19 +355,20 @@ element ProdPackPlanScheduleOrder
     in: ProdPackPlanWorkOrder
     out: ProdPackPlanWorkOrder
 
-element ProdPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: ProdPackMakeOperator
     title: "Line Operator (Production Department / Packaging Line / Assembly Cell)"
 
-element ProdPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: ProdPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Production Department / Packaging Line / Assembly Cell)"
 
-element ProdPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: ProdPackMakeAssembleBatch
@@ -360,19 +377,20 @@ element ProdPackMakeAssembleBatch
     in: ProdPackMakeAssemblyBatch
     out: ProdPackMakeAssemblyBatch
 
-element ProdPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: ProdPackCheckInspector
     title: "Quality Inspector (Production Department / Packaging Line / Quality Cell)"
 
-element ProdPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: ProdPackCheckQualityCert
     title: "Quality Inspection Certificate (Production Department / Packaging Line / Quality Cell)"
 
-element ProdPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: ProdPackCheckVerifyBatch
@@ -381,19 +399,20 @@ element ProdPackCheckVerifyBatch
     in: ProdPackCheckQualityCert
     out: ProdPackCheckQualityCert
 
-element DistMachPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: DistMachPlanPlanner
     title: "Production Planner (Distribution Department / Machining Line / Planning Cell)"
 
-element DistMachPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: DistMachPlanWorkOrder
     title: "Production Work Order (Distribution Department / Machining Line / Planning Cell)"
 
-element DistMachPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: DistMachPlanScheduleOrder
@@ -402,19 +421,20 @@ element DistMachPlanScheduleOrder
     in: DistMachPlanWorkOrder
     out: DistMachPlanWorkOrder
 
-element DistMachMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: DistMachMakeOperator
     title: "Line Operator (Distribution Department / Machining Line / Assembly Cell)"
 
-element DistMachMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: DistMachMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Distribution Department / Machining Line / Assembly Cell)"
 
-element DistMachMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: DistMachMakeAssembleBatch
@@ -423,19 +443,20 @@ element DistMachMakeAssembleBatch
     in: DistMachMakeAssemblyBatch
     out: DistMachMakeAssemblyBatch
 
-element DistMachCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: DistMachCheckInspector
     title: "Quality Inspector (Distribution Department / Machining Line / Quality Cell)"
 
-element DistMachCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: DistMachCheckQualityCert
     title: "Quality Inspection Certificate (Distribution Department / Machining Line / Quality Cell)"
 
-element DistMachCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: DistMachCheckVerifyBatch
@@ -444,19 +465,20 @@ element DistMachCheckVerifyBatch
     in: DistMachCheckQualityCert
     out: DistMachCheckQualityCert
 
-element DistAssyPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: DistAssyPlanPlanner
     title: "Production Planner (Distribution Department / Assembly Line / Planning Cell)"
 
-element DistAssyPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: DistAssyPlanWorkOrder
     title: "Production Work Order (Distribution Department / Assembly Line / Planning Cell)"
 
-element DistAssyPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: DistAssyPlanScheduleOrder
@@ -465,19 +487,20 @@ element DistAssyPlanScheduleOrder
     in: DistAssyPlanWorkOrder
     out: DistAssyPlanWorkOrder
 
-element DistAssyMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: DistAssyMakeOperator
     title: "Line Operator (Distribution Department / Assembly Line / Assembly Cell)"
 
-element DistAssyMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: DistAssyMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Distribution Department / Assembly Line / Assembly Cell)"
 
-element DistAssyMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: DistAssyMakeAssembleBatch
@@ -486,19 +509,20 @@ element DistAssyMakeAssembleBatch
     in: DistAssyMakeAssemblyBatch
     out: DistAssyMakeAssemblyBatch
 
-element DistAssyCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: DistAssyCheckInspector
     title: "Quality Inspector (Distribution Department / Assembly Line / Quality Cell)"
 
-element DistAssyCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: DistAssyCheckQualityCert
     title: "Quality Inspection Certificate (Distribution Department / Assembly Line / Quality Cell)"
 
-element DistAssyCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: DistAssyCheckVerifyBatch
@@ -507,19 +531,20 @@ element DistAssyCheckVerifyBatch
     in: DistAssyCheckQualityCert
     out: DistAssyCheckQualityCert
 
-element DistPackPlanPlanner
+element
     class: "Subject"
     type: "Subject"
     name: DistPackPlanPlanner
     title: "Production Planner (Distribution Department / Packaging Line / Planning Cell)"
 
-element DistPackPlanWorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: DistPackPlanWorkOrder
     title: "Production Work Order (Distribution Department / Packaging Line / Planning Cell)"
 
-element DistPackPlanScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: DistPackPlanScheduleOrder
@@ -528,19 +553,20 @@ element DistPackPlanScheduleOrder
     in: DistPackPlanWorkOrder
     out: DistPackPlanWorkOrder
 
-element DistPackMakeOperator
+element
     class: "Subject"
     type: "Subject"
     name: DistPackMakeOperator
     title: "Line Operator (Distribution Department / Packaging Line / Assembly Cell)"
 
-element DistPackMakeAssemblyBatch
+element
     class: "Object"
     type: "Object"
+    category: "matter"
     name: DistPackMakeAssemblyBatch
     title: "Manufactured Assembly Batch (Distribution Department / Packaging Line / Assembly Cell)"
 
-element DistPackMakeAssembleBatch
+element
     class: "Action"
     type: "Action"
     name: DistPackMakeAssembleBatch
@@ -549,19 +575,20 @@ element DistPackMakeAssembleBatch
     in: DistPackMakeAssemblyBatch
     out: DistPackMakeAssemblyBatch
 
-element DistPackCheckInspector
+element
     class: "Subject"
     type: "Subject"
     name: DistPackCheckInspector
     title: "Quality Inspector (Distribution Department / Packaging Line / Quality Cell)"
 
-element DistPackCheckQualityCert
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: DistPackCheckQualityCert
     title: "Quality Inspection Certificate (Distribution Department / Packaging Line / Quality Cell)"
 
-element DistPackCheckVerifyBatch
+element
     class: "Action"
     type: "Action"
     name: DistPackCheckVerifyBatch
