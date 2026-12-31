@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.8] - 2026-12-31
+
+### Fixed
+
+* Added `[tool.setuptools.package-data]` (`i18n/*.json`) to `logos/pyproject.toml` so wheel installs include `logos/i18n/en.json` and `logos/i18n/pl.json`.
+
 ## [1.0.7] - 2026-12-31
 
 ### Added
