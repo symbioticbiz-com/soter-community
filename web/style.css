@@ -367,6 +367,15 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.sbs-footer-brand:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+.sbs-footer-brand:hover .sbs-footer-brand-text {
+  text-decoration: underline;
 }
 .sbs-logo-footer {
   width: 20px;

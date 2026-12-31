@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.9] - 2026-12-31
+
+### Changed
+
+* Updated Web Playground topbar and footer (`web/index.html`, `web/style.css`): renamed `Docs` to `Documentation` in topbar, removed redundant `SymbioticBiz.com` footer link, and linked the copyright notice (`© <year> SOTER · Symbiotic Business Solutions`) to `https://symbioticbiz.com` with hover-only underline.
+
 ## [1.0.8] - 2026-12-31
 
 ### Fixed
