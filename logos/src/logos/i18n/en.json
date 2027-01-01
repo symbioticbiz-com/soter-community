@@ -396,7 +396,7 @@
     "ui_ontology": "Ontology",
     "ui_general": "General",
     "ui_apis": "Interfaces",
-    "ui_akasha": "Ledger",
+    "ui_scel": "Ledger",
     "ui_stream": "Ledger",
     "ui_ledger": "Ledger",
     "ui_files": "Files",
