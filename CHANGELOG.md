@@ -2,6 +2,12 @@
 
 All notable changes to `soter-community` are documented in this file.
 
+## [1.0.11] - 2027-01-01
+
+### Changed
+
+* Synchronized the `.model` example in `docs/Quickstart.md` with canonical `Strict lint` syntax (bare `element` headers and explicit Object `category: "memory"`).
+
 ## [1.0.10] - 2026-12-31
 
 ### Changed

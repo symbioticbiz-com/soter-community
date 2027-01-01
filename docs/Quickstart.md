@@ -9,23 +9,24 @@ Every SOTER model starts with `soter v1` and declares **SVO (Subject–Verb–Ob
 ```text
 soter v1
 
-element Cell1Planner
+element
     class: "Subject"
     type: "Subject"
     name: Cell1Planner
     title: "Production Planner (Planning Cell)"
 
-element Cell1WorkOrder
+element
     class: "Object"
     type: "Object"
+    category: "memory"
     name: Cell1WorkOrder
     title: "Production Work Order (Planning Cell)"
 
-element Cell1ScheduleOrder
+element
     class: "Action"
     type: "Action"
     name: Cell1ScheduleOrder
-    title: "Schedules production work order for execution"
+    title: "Schedules production work order for execution (Planning Cell)"
     performer: Cell1Planner
     in: Cell1WorkOrder
     out: Cell1WorkOrder
